@@ -2,6 +2,12 @@
 
 All notable updates to this library are recorded here.
 
+## [0.28.0] - 2026-11-22
+
+### Added
+
+- Design-19 Compositor: guide to robbietilton/Compositor (MIT, commit 8654628). Free, open-source Photoshop-style image editor for Apple silicon Macs; AI agents can build and edit layered .comp projects that update live on the canvas.
+
 ## [0.27.0] - 2026-11-21
 
 ### Added
