@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UI-43 · Liquid Glass</title>
+<link rel="stylesheet" href="assets/demo.css">
+<style>
+/* UI-43 · Liquid Glass (液態玻璃). Interaction CSS for this demo only. */
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:6px}
+.toolbar .btn{min-height:44px;font-size:15px}
+.scene{position:relative;border-radius:var(--r-lg);overflow:hidden;min-height:520px;padding:clamp(16px,4vw,32px);
+  display:grid;grid-template-columns:auto 1fr;gap:clamp(16px,4vw,40px);align-items:start;
+  background:#0C0F24;color:#F2F4FF;isolation:isolate}
+.scene::before{content:"";position:absolute;inset:-20%;z-index:-1;
+  background:radial-gradient(38% 30% at 22% 18%,#7B5CFF 0,transparent 70%),
+             radial-gradient(34% 28% at 80% 30%,#22C7E8 0,transparent 70%),
+             radial-gradient(40% 34% at 35% 85%,#FF5EA8 0,transparent 70%),
+             radial-gradient(30% 26% at 85% 85%,#3A6BFF 0,transparent 70%);
+  filter:blur(8px);animation:drift 18s ease-in-out infinite alternate}
+.scene::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 28px)}
+@keyframes drift{to{transform:translate(4%,-3%) rotate(6deg)}}
+
+/* menu */
+.lg{position:relative;contain:layout;list-style:none;margin:0;padding:8px;display:flex;gap:2px;
+  border-radius:24px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.lg.v{flex-direction:column;width:220px}
+.lg.h{display:inline-flex}
+.lg li{position:relative;z-index:1}
+.lg button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:12px;width:100%;
+  min-height:44px;padding:0 16px;border-radius:16px;font:600 15px/1 var(--f-body);color:rgba(242,244,255,.72);cursor:pointer;
+  transition:color .25s var(--ease)}
+.lg.h button{padding:0 18px;justify-content:center}
+.lg button:hover{color:#fff}
+.lg button[aria-current="page"],.lg button[aria-selected="true"]{color:#fff}
+.lg button:focus-visible{outline:2px solid #9FF0FF;outline-offset:-2px}
+.lg svg{width:18px;height:18px;flex:none}
+.lg .badge{margin-left:auto;min-width:20px;height:20px;border-radius:10px;background:#fff;color:#0C0F24;font:700 11px/20px var(--f-body);text-align:center}
+
+/* the glass capsule */
+.lg .cap{position:absolute;z-index:0;left:0;top:0;border-radius:16px;pointer-events:none;will-change:transform;
+  background:linear-gradient(135deg,rgba(255,255,255,.26),rgba(255,255,255,.08) 45%,rgba(255,255,255,.14));
+  -webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -1px 0 rgba(255,255,255,.12),inset 0 0 0 1px rgba(255,255,255,.18),0 8px 24px -8px rgba(0,0,0,.45)}
+.lg .cap::before{content:"";position:absolute;inset:2px 10% auto 10%;height:40%;border-radius:inherit;
+  background:linear-gradient(rgba(255,255,255,.28),transparent);opacity:.5}
+
+.side{display:grid;gap:22px;align-content:start;min-width:0}
+.side h2{font-family:var(--f-display);font-weight:800;text-transform:uppercase;font-size:clamp(30px,5vw,48px);line-height:.95}
+.side p{color:rgba(242,244,255,.75);max-width:42ch;font-size:15.5px}
+.side .lbl{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(242,244,255,.6)}
+
+@media (max-width:700px){
+  .scene{grid-template-columns:1fr}
+  .lg.v{width:100%;flex-direction:row;overflow-x:auto;scrollbar-width:none}
+  .lg.v button{padding:0 14px;white-space:nowrap}
+  .lg.v .badge{margin-left:6px}
+}
+[data-motion="reduce"] .scene::before{animation:none}
+[data-motion="reduce"] .lg button{transition:none}
+</style>
+</head>
+<body>
+<header class="d-top"><div class="wrap">
+  <a href="./">← All demos</a>
+  <nav class="d-nav"><a href="ui-24-card-to-hero-carousel.html">Prev</a><a href="ui-44-glass-dock.html">Next</a><a href="https://github.com/LillianOu/ui-interaction-library/blob/main/skills/ui-43-liquid-glass/SKILL.md" target="_blank" rel="noopener">Skill</a></nav>
+</div></header>
+
+<main>
+  <section class="d-intro wrap">
+    <p class="d-num">UI-43 · Layout · Navigation & Views 導覽與視圖</p>
+    <h1>Liquid Glass</h1>
+    <p class="zh">液態玻璃</p>
+    <p class="lede">Pick another menu item. The glass capsule stretches toward it like a drop of water, then springs into place. Try jumping from the top to the bottom, and clicking again before it lands.</p>
+    <div class="d-try"><span>Mouse</span><span>Touch</span><span>Keyboard: Tab, arrows, Home / End</span></div>
+    <div class="toolbar"><button class="btn btn-ghost" type="button" id="motionBtn" aria-pressed="false">Preview reduced motion</button></div>
+  </section>
+  <section class="d-stage wrap" aria-label="Demo">
+    <div class="scene">
+      <ul class="lg v" id="side" aria-label="Demo app menu">
+        <li><button type="button" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</button></li>
+        <li><button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>Posts</button></li>
+        <li><button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Messages<span class="badge" aria-label="2 unread">2</span></button></li>
+        <li><button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></svg>Friends</button></li>
+        <li><button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21a2 2 0 0 0 4 0"/></svg>Alerts</button></li>
+        <li><button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Pages</button></li>
+        <li><button type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button></li>
+      </ul>
+      <div class="side">
+        <div>
+          <p class="lbl" id="where">Home</p>
+          <h2>One capsule,<br>two edges.</h2>
+        </div>
+        <p>The edge in the direction of travel leaves first; the far edge follows on a spring. While they're apart the capsule thins out, which is what makes it read as liquid.</p>
+        <p class="lbl">Also works sideways</p>
+        <div><div class="lg h" id="seg" role="tablist" aria-label="Range">
+          <button type="button" role="tab" aria-selected="false">Day</button>
+          <button type="button" role="tab" aria-selected="true">Week</button>
+          <button type="button" role="tab" aria-selected="false">Month</button>
+          <button type="button" role="tab" aria-selected="false">Year</button>
+        </div></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="d-foot"><div class="wrap"><span>Skill Library · Lilian O.</span><a href="https://github.com/LillianOu/ui-interaction-library/blob/main/skills/ui-43-liquid-glass/SKILL.md" target="_blank" rel="noopener">Read the skill</a></div></footer>
+
+<script>
+(() => {
+'use strict';
+const root = document.documentElement;
+const mq = matchMedia('(prefers-reduced-motion: reduce)');
+const motionBtn = document.getElementById('motionBtn');
+let forced = null;
+const reduced = () => root.dataset.motion === 'reduce';
+function applyMotion() {
+  const r = forced === null ? mq.matches : forced;
+  root.dataset.motion = r ? 'reduce' : 'full';
+  motionBtn.setAttribute('aria-pressed', String(r));
+  motionBtn.textContent = r ? 'Back to full motion' : 'Preview reduced motion';
+}
+motionBtn.addEventListener('click', () => { forced = !reduced(); applyMotion(); });
+mq.addEventListener('change', () => { forced = null; applyMotion(); });
+applyMotion();
+
+/* Liquid Glass: one capsule, two edges on springs with different stiffness */
+function liquidGlass(list, { attr, onSelect }) {
+  const items = [...list.querySelectorAll('button')];
+  const cap = document.createElement(list.tagName === 'UL' ? 'li' : 'span');
+  cap.className = 'cap'; cap.setAttribute('aria-hidden', 'true');
+  list.prepend(cap);
+  const vertical = () => getComputedStyle(list).flexDirection === 'column';
+  // per-axis state: a = start edge, b = end edge, c = cross position, s = cross size
+  const st = { a: 0, b: 0, va: 0, vb: 0, ta: 0, tb: 0, c: 0, s: 0, lead: 'b' };
+  let raf = 0, last = 0, sel = items.findIndex(b => b.getAttribute(attr) === 'true' || b.getAttribute(attr) === 'page');
+  if (sel < 0) sel = 0;
+
+  function measure(i) {
+    const r = items[i].getBoundingClientRect(), L = list.getBoundingClientRect();
+    const v = vertical();
+    const x = list.scrollLeft, y = list.scrollTop;
+    return v ? { a: r.top - L.top + y, b: r.bottom - L.top + y, c: r.left - L.left + x, s: r.width, v }
+             : { a: r.left - L.left + x, b: r.right - L.left + x, c: r.top - L.top + y, s: r.height, v };
+  }
+  function draw() {
+    const v = vertical(), len = st.b - st.a;
+    const target = st.tb - st.ta || 1;
+    const stretch = Math.max(0, len / target - 1);
+    const squash = 1 - Math.min(0.1, stretch * 0.12);
+    const s = st.s * squash, c = st.c + (st.s - s) / 2;
+    if (v) { cap.style.transform = `translate(${c}px,${st.a}px)`; cap.style.width = s + 'px'; cap.style.height = len + 'px'; }
+    else { cap.style.transform = `translate(${st.a}px,${c}px)`; cap.style.width = len + 'px'; cap.style.height = s + 'px'; }
+  }
+  function snap(i) {
+    const m = measure(i); Object.assign(st, { a: m.a, b: m.b, ta: m.a, tb: m.b, va: 0, vb: 0, c: m.c, s: m.s }); draw();
+  }
+  function step(t) {
+    const dt = Math.min(0.032, (t - (last || t)) / 1000) || 1 / 60; last = t;
+    const fast = { k: 520, d: 38 }, slow = { k: 230, d: 19 };
+    const A = st.lead === 'a' ? fast : slow, B = st.lead === 'b' ? fast : slow;
+    st.va += (A.k * (st.ta - st.a) - A.d * st.va) * dt; st.a += st.va * dt;
+    st.vb += (B.k * (st.tb - st.b) - B.d * st.vb) * dt; st.b += st.vb * dt;
+    if (st.b - st.a < 8) st.b = st.a + 8;
+    draw();
+    const done = Math.abs(st.ta - st.a) < .3 && Math.abs(st.tb - st.b) < .3 && Math.abs(st.va) < 2 && Math.abs(st.vb) < 2;
+    if (done) { st.a = st.ta; st.b = st.tb; draw(); raf = 0; last = 0; return; }
+    raf = requestAnimationFrame(step);
+  }
+  function select(i, focus) {
+    if (i === sel && !focus) return;
+    items.forEach((b, j) => {
+      if (attr === 'aria-current') { j === i ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'); }
+      else b.setAttribute(attr, String(j === i));
+      b.tabIndex = j === i ? 0 : -1;
+    });
+    if (focus) items[i].focus({ preventScroll: true });
+    if (list.scrollWidth > list.clientWidth) items[i].scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: reduced() ? 'auto' : 'smooth' });
+    const m = measure(i);
+    st.lead = m.a > st.ta ? 'b' : 'a';
+    st.ta = m.a; st.tb = m.b; st.c = m.c; st.s = m.s; sel = i;
+    onSelect && onSelect(items[i]);
+    if (reduced()) { cancelAnimationFrame(raf); raf = 0; snap(i); return; }
+    if (!raf) { last = 0; raf = requestAnimationFrame(step); }
+  }
+  items.forEach((b, i) => {
+    b.tabIndex = i === sel ? 0 : -1;
+    b.addEventListener('click', () => select(i));
+  });
+  list.addEventListener('keydown', e => {
+    const v = vertical(), n = items.length;
+    const map = { [v ? 'ArrowDown' : 'ArrowRight']: sel + 1, [v ? 'ArrowUp' : 'ArrowLeft']: sel - 1, Home: 0, End: n - 1 };
+    if (!(e.key in map)) return;
+    e.preventDefault(); select((map[e.key] + n) % n, true);
+  });
+  const ro = new ResizeObserver(() => { cancelAnimationFrame(raf); raf = 0; snap(sel); });
+  ro.observe(list);
+  if (document.fonts) document.fonts.ready.then(() => snap(sel));
+  snap(sel);
+}
+
+const where = document.getElementById('where');
+liquidGlass(document.getElementById('side'), { attr: 'aria-current', onSelect: b => { where.textContent = b.textContent.replace(/\d+$/, '').trim(); } });
+liquidGlass(document.getElementById('seg'), { attr: 'aria-selected' });
+})();
+</script>
+</body>
+</html>

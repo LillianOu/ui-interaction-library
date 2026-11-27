@@ -6,7 +6,7 @@ Every skill Lilian O. uses, in one place, sorted by category. Each entry is a se
 
 ```
 Skill Library
-├── 1. UI Library        effects you put into pages and apps       UI-01 … UI-42
+├── 1. UI Library        effects you put into pages and apps       UI-01 … UI-44
 ├── 2. Tool Library      tools you use to make things
 │   ├── Design                                                      Design-01 … Design-19
 │   ├── Dev & Workflow                                              Dev-01 … Dev-14
@@ -25,7 +25,7 @@ Reusable interactions and motion effects. Each is an implementation recipe with 
 
 | Shelf | Categories |
 | --- | --- |
-| 版面 / Layout | 導覽與視圖 Navigation & Views (5) · 網格與面板 Grids & Panels (5) |
+| 版面 / Layout | 導覽與視圖 Navigation & Views (7) · 網格與面板 Grids & Panels (5) |
 | 元件 / Components | 輸入與控制 Inputs & Controls (5) · 回饋與載入 Feedback & Loading (3) |
 | 動效 / Motion | 動效基礎 Motion Foundations (3) · 滾動動效 Scroll (5) · 游標與懸停 Cursor & Hover (7) · 文字動效 Text & Type (5) · 氛圍與吸睛 Ambient & Attention (4) |
 
@@ -44,6 +44,8 @@ Moving between views and pages: expanding cards, sheets, tabs, menus, carousels.
 | UI-20 | 檔案夾標籤頁 | Folder Tabs | Tap / keyboard | [`ui-20-folder-tabs`](skills/ui-20-folder-tabs/SKILL.md) |
 | UI-23 | 後台菜單六式 | Dashboard Nav Patterns (Transparent Nav · Right Rail · Expanding Tab · Title as Nav · Icon Rail · Quick Actions) | Tap / keyboard | [`ui-23-dashboard-nav-patterns`](skills/ui-23-dashboard-nav-patterns/SKILL.md) |
 | UI-24 | 卡片展開輪播 | Card-to-Hero Carousel | Click / tap / swipe | [`ui-24-card-to-hero-carousel`](skills/ui-24-card-to-hero-carousel/SKILL.md) |
+| UI-43 | 液態玻璃 | Liquid Glass | Tap / keyboard | [`ui-43-liquid-glass`](skills/ui-43-liquid-glass/SKILL.md) |
+| UI-44 | 玻璃停靠欄 | Glass Dock | Hover / drag / keyboard | [`ui-44-glass-dock`](skills/ui-44-glass-dock/SKILL.md) |
 
 #### 網格與面板 / Grids & Panels
 
@@ -244,7 +246,7 @@ Links to check, not skills.
 
 | Category | Next |
 | --- | --- |
-| UI | UI-43 |
+| UI | UI-45 |
 | Design | Design-20 |
 | Dev & Workflow | Dev-15 |
 | Video & Media | Video-09 |

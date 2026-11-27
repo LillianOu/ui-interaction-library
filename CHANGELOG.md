@@ -2,6 +2,13 @@
 
 All notable updates to this library are recorded here.
 
+## [0.29.0] - 2026-11-28
+
+### Added
+
+- UI-43 Liquid Glass (液態玻璃), Navigation & Views: the selected menu item sits on a translucent glass capsule that stretches like a water drop as it moves to the new item, then springs back. Vertical sidebar and horizontal tab bar, keyboard arrows, reduced-motion fallback. Demo: `demo/ui-43-liquid-glass.html`.
+- UI-44 Glass Dock (玻璃停靠欄), Navigation & Views: icon-only frosted dock centred at the bottom; the icon under the pointer grows, its neighbours grow a little with it, and its name shows above. Mouse, touch drag, keyboard, reduced-motion fallback. Demo: `demo/ui-44-glass-dock.html`.
+
 ## [0.28.0] - 2026-11-22
 
 ### Added
