@@ -2,6 +2,12 @@
 
 All notable updates to this library are recorded here.
 
+## [0.30.0] - 2026-11-28
+
+### Added
+
+- Dev-15 graphify: guide to safishamsi/graphify (Apache-2.0 and MIT, commit 0f22ae7). Maps a large project folder into a queryable knowledge graph (graph.html, GRAPH_REPORT.md, graph.json) so agents use targeted look-ups instead of reading every file.
+
 ## [0.29.0] - 2026-11-28
 
 ### Added

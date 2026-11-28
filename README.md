@@ -9,7 +9,7 @@ Skill Library
 ├── 1. UI Library        effects you put into pages and apps       UI-01 … UI-44
 ├── 2. Tool Library      tools you use to make things
 │   ├── Design                                                      Design-01 … Design-19
-│   ├── Dev & Workflow                                              Dev-01 … Dev-14
+│   ├── Dev & Workflow                                              Dev-01 … Dev-15
 │   ├── Video & Media                                               Video-01 … Video-08
 │   ├── Content & Social                                            Content-01 … Content-02
 │   └── Music                                                       Music-01 … Music-02
@@ -196,6 +196,7 @@ In workflow order.
 | Dev-12 | [T3 Code](skills/dev-12-t3-code/SKILL.md) | Run Claude Code or Codex in an app window (desktop, web, phone) instead of Terminal |
 | Dev-13 | [Orca](skills/dev-13-orca/SKILL.md) | Run several coding agents side by side, each in its own copy of the project |
 | Dev-14 | [Obscura](skills/dev-14-obscura/SKILL.md) | Light browser for agents that reads many pages as clean Markdown |
+| Dev-15 | [graphify](skills/dev-15-graphify/SKILL.md) | Turn a large project folder (code, docs, PDFs, images, video) into a knowledge graph agents can query instead of reading every file |
 
 ### Video & Media / 影片與媒體
 
@@ -248,7 +249,7 @@ Links to check, not skills.
 | --- | --- |
 | UI | UI-45 |
 | Design | Design-20 |
-| Dev & Workflow | Dev-15 |
+| Dev & Workflow | Dev-16 |
 | Video & Media | Video-09 |
 | Content & Social | Content-03 |
 | Music | Music-03 |
