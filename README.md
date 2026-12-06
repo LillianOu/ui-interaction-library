@@ -8,7 +8,7 @@ Every skill Lilian O. uses, in one place, sorted by category. Each entry is a se
 Skill Library
 ├── 1. UI Library        effects you put into pages and apps       UI-01 … UI-44
 ├── 2. Tool Library      tools you use to make things
-│   ├── Design                                                      Design-01 … Design-19
+│   ├── Design                                                      Design-01 … Design-20
 │   ├── Dev & Workflow                                              Dev-01 … Dev-15
 │   ├── Video & Media                                               Video-01 … Video-08
 │   ├── Content & Social                                            Content-01 … Content-02
@@ -177,6 +177,7 @@ In workflow order.
 | Design-17 | [motion-design-skill](skills/design-17-motion-design-skill/SKILL.md) | Motion principles for any animation: purpose, timing, easing and choreography, in any library |
 | Design-18 | [Astryx](skills/design-18-astryx/SKILL.md) | Meta's open-source React design system: 150+ accessible components, themes and templates that AI agents can read |
 | Design-19 | [Compositor](skills/design-19-compositor/SKILL.md) | Free open-source Photoshop alternative for Mac: layers, masks, adjustments, retouching, PSD import; AI agents can build layered .comp projects live |
+| Design-20 | [reanimate](skills/design-20-reanimate/SKILL.md) | Rebuild an animation from a live site, screen recording, mp4, gif or Lottie in your own code, checked against the original frame by frame |
 
 ### Dev & Workflow / 開發與工作流
 
@@ -248,7 +249,7 @@ Links to check, not skills.
 | Category | Next |
 | --- | --- |
 | UI | UI-45 |
-| Design | Design-20 |
+| Design | Design-21 |
 | Dev & Workflow | Dev-16 |
 | Video & Media | Video-09 |
 | Content & Social | Content-03 |

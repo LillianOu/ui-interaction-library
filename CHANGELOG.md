@@ -2,6 +2,12 @@
 
 All notable updates to this library are recorded here.
 
+## [0.31.0] - 2026-12-06
+
+### Added
+
+- Design-20 reanimate: guide to NiazMorshed2007/reanimate (MIT, commit 3f7a55a). Claude Code skill that rebuilds an animation from a live site, screen recording, mp4, gif or Lottie file and compares the copy with the original frame by frame until timing, easing and layout match.
+
 ## [0.30.0] - 2026-11-28
 
 ### Added
