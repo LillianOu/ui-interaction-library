@@ -12,7 +12,8 @@ Skill Library
 │   ├── Dev & Workflow                                              Dev-01 … Dev-15
 │   ├── Video & Media                                               Video-01 … Video-08
 │   ├── Content & Social                                            Content-01 … Content-02
-│   └── Music                                                       Music-01 … Music-02
+│   ├── Music                                                       Music-01 … Music-02
+│   └── 3D Printing                                                 3DPrint-01
 ├── 3. Learning Library  learning from books, courses and talks     Learning-01
 └── 4. References        links to check, not skills
 ```
@@ -230,6 +231,14 @@ Writing songs for AI music tools. Use Music-01 for the lyrics, then Music-02 for
 | Music-01 | [Suno Lyric Weaver](skills/music-01-suno-lyric-weaver/SKILL.md) | Rhymed, hook-first Suno lyrics with section tags; built for Mandarin |
 | Music-02 | [Suno Style Prompt](skills/music-02-suno-style-prompt/SKILL.md) | Suno Style prompt: genre blend, BPM, instruments, vocal, mood, exclusions, A/B variants |
 
+### 3D Printing / 3D 列印
+
+Making and preparing models for a 3D printer.
+
+| No. | Skill | Job |
+| --- | --- | --- |
+| 3DPrint-01 | [CADAM](skills/3dprint-01-cadam/SKILL.md) | Turn a text description or image into a 3D model with adjustable measurements, then export an STL to print |
+
 ## 3. Learning Library / 學習庫
 
 Turning books, courses, talks and podcasts into knowledge you can use.
@@ -254,6 +263,7 @@ Links to check, not skills.
 | Video & Media | Video-09 |
 | Content & Social | Content-03 |
 | Music | Music-03 |
+| 3D Printing | 3DPrint-02 |
 | Learning | Learning-02 |
 
 A new skill joins the category it fits and takes that category's next number; see `CONTRIBUTING.md`.
