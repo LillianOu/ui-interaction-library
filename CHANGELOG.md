@@ -2,6 +2,13 @@
 
 All notable updates to this library are recorded here.
 
+## [0.32.0] - 2026-12-23
+
+### Added
+
+- New Tool Library category: 3D Printing (3D 列印), numbered from 3DPrint-01.
+- 3DPrint-01 CADAM: guide to Adam-CAD/CADAM (GPL-3.0, commit b85f10f). Open-source web app that turns a text description or image into a 3D model with adjustable measurements and exports STL, SCAD and DXF. Includes beginner steps from model to print.
+
 ## [0.31.0] - 2026-12-06
 
 ### Added
