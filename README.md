@@ -1,6 +1,6 @@
-# Lilian O. — Skill Library
+# AARVO Skill Library
 
-Every skill Lilian O. uses, in one place, sorted by category. Each entry is a self-contained `SKILL.md` that people can read and AI tools (Claude, Claude Code, Codex, Cursor) can use directly.
+Every skill AARVO uses, in one place, sorted by category. Each entry is a self-contained `SKILL.md` that people can read and AI tools (Claude, Claude Code, Codex, Cursor) can use directly.
 
 **For AI agents:** read this page first, then open the `SKILL.md` of the entry you need. Agent rules are in [`AGENTS.md`](AGENTS.md).
 
