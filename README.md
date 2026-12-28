@@ -8,7 +8,7 @@ Every skill AARVO uses, in one place, sorted by category. Each entry is a self-c
 Skill Library
 ├── 1. UI Library        effects you put into pages and apps       UI-01 … UI-44
 ├── 2. Tool Library      tools you use to make things
-│   ├── Design                                                      Design-01 … Design-20
+│   ├── Design                                                      Design-01 … Design-21
 │   ├── Dev & Workflow                                              Dev-01 … Dev-15
 │   ├── Video & Media                                               Video-01 … Video-09
 │   ├── Content & Social                                            Content-01 … Content-02
@@ -178,6 +178,7 @@ In workflow order.
 | Design-18 | [Astryx](skills/design-18-astryx/SKILL.md) | Meta's open-source React design system: 150+ accessible components, themes and templates that AI agents can read |
 | Design-19 | [Compositor](skills/design-19-compositor/SKILL.md) | Free open-source Photoshop alternative for Mac: layers, masks, adjustments, retouching, PSD import; AI agents can build layered .comp projects live |
 | Design-20 | [reanimate](skills/design-20-reanimate/SKILL.md) | Rebuild an animation from a live site, screen recording, mp4, gif or Lottie in your own code, checked against the original frame by frame |
+| Design-21 | [Character Sheet Builder](skills/design-21-character-sheet-builder/SKILL.md) | Consistent character reference sheets from an image or description: hero, turnaround, 12 expressions, 12 poses, details and palette |
 
 ### Dev & Workflow / 開發與工作流
 
@@ -250,7 +251,7 @@ Links to check, not skills.
 | Category | Next |
 | --- | --- |
 | UI | UI-45 |
-| Design | Design-21 |
+| Design | Design-22 |
 | Dev & Workflow | Dev-16 |
 | Video & Media | Video-10 |
 | Content & Social | Content-03 |

@@ -2,6 +2,12 @@
 
 All notable updates to this library are recorded here.
 
+## [0.33.0] - 2026-12-29
+
+### Added
+
+- Design-21 Character Sheet Builder (角色設定表): turns a reference image or written description into a consistent character reference sheet, with a hero, five-view turnaround, 12 expressions, 12 poses, proportions, design details, palette and profile. Landscape sheet, individual sheets, Instagram carousel or animation reference.
+
 ## [0.32.0] - 2026-12-29
 
 ### Added
