@@ -2,6 +2,12 @@
 
 All notable updates to this library are recorded here.
 
+## [0.32.0] - 2026-12-29
+
+### Added
+
+- Video-09 AI Video Prompt Director: turns one sentence, a story or a reference image into a timed storyboard and one copy-ready prompt for AI video generators. Includes the reported Muse Video 2 limits (December 2026).
+
 ## [0.31.0] - 2026-12-06
 
 ### Added
