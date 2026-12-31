@@ -1,10 +1,10 @@
 ---
 name: ui-35-scramble-text
-description: Use when a tech, AI, security or launch headline should decode into place, with characters cycling through random glyphs and locking in from left to right. Scramble Text (亂碼解碼) recipe with timing, layout stability, screen readers and reduced-motion handling.
+description: Use when a tech, AI, security or launch headline should decode into place, with characters cycling through random glyphs and locking in from left to right. Scramble Text recipe with timing, layout stability, screen readers and reduced-motion handling.
 ---
-# UI-35 — 亂碼解碼 / Scramble Text
+# UI-35 — Scramble Text
 
-**Category:** 文字動效 / Text & Type
+**Category:** Text & Type
 
 ## Effect
 
@@ -45,9 +45,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Give the headline a Scramble Text entrance: characters cycle through random glyphs and lock in from left to right over about one second when it enters the screen. | 標題加亂碼解碼（Scramble Text）：進入畫面時字元先亂跳，約一秒內從左到右逐個定格成正確文字。 |
+| English prompt line |
+| --- |
+| Give the headline a Scramble Text entrance: characters cycle through random glyphs and lock in from left to right over about one second when it enters the screen. |
 
 ## Copy-ready English prompt
 

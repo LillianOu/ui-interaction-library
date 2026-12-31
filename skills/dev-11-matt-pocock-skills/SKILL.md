@@ -4,7 +4,7 @@ description: Use when building an app with a coding agent and you need to turn a
 ---
 # Dev-11 — Matt Pocock Skills
 
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [mattpocock/skills](https://github.com/mattpocock/skills) `to-spec` · `prototype` · `diagnosing-bugs` · `code-review` · `teach` · `handoff` (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skills' text; install the originals to use them.

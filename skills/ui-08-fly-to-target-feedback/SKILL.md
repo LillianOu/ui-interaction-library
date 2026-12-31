@@ -1,10 +1,10 @@
 ---
 name: ui-08-fly-to-target-feedback
-description: Use when confirming add-to-cart, save or add-to-list actions with an item flying to its destination. Fly-to-Target Feedback (飛向目標的回饋) UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
+description: Use when confirming add-to-cart, save or add-to-list actions with an item flying to its destination. Fly-to-Target Feedback UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
 ---
-# UI-08 — 飛向目標的回饋 / Fly-to-Target Feedback
+# UI-08 — Fly-to-Target Feedback
 
-**Category:** 回饋與載入 / Feedback & Loading
+**Category:** Feedback & Loading
 
 ## Effect
 

@@ -3,7 +3,7 @@ name: design-03-taste-pack
 description: Use when a website, landing page, portfolio or app screen (web dashboard or mobile app) needs a visual direction that does not look generic or AI-made, when an existing UI needs a restyle, or when you want a reference board before code. Taste Pack routes to Leonxlnx's Taste Skill family (design-taste-frontend, the classic dial-based variants and the image-generation reference skills), Together AI's Hallmark (hard anti-AI-look rules), akseolabs' Cinematic UI (direction from a real film) and Anthropic's frontend-design.
 ---
 # Design-03 — Taste Pack
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) `design-taste-frontend` (MIT) · [Leonxlnx/taste-skill-classics](https://github.com/Leonxlnx/taste-skill-classics) `high-end-visual-design`, `minimalist-ui`, `industrial-brutalist-ui`, `gpt-taste`, `design-taste-frontend-v2-experimental` (MIT) · [Leonxlnx/imagegen-skills](https://github.com/Leonxlnx/imagegen-skills) `imagegen-frontend-web`, `imagegen-frontend-mobile`, `brandkit`, `image-to-code` (MIT) · [Nutlope/hallmark](https://github.com/Nutlope/hallmark) `hallmark` (MIT) · [akseolabs-seo/cinematic-ui](https://github.com/akseolabs-seo/cinematic-ui) `cinematic-ui` (MIT) · [anthropics/skills](https://github.com/anthropics/skills) `frontend-design` (Apache-2.0)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skills' text; install the originals to use them.

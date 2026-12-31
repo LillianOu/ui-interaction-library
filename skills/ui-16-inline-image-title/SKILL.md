@@ -1,10 +1,10 @@
 ---
 name: ui-16-inline-image-title
-description: Use when a headline should carry a small rounded image inside the line of text that opens in place into a full-width photo. Inline Image Title (標題嵌小圖) recipe with keyboard, focus and reduced-motion handling.
+description: Use when a headline should carry a small rounded image inside the line of text that opens in place into a full-width photo. Inline Image Title recipe with keyboard, focus and reduced-motion handling.
 ---
-# UI-16 — 標題嵌小圖 / Inline Image Title
+# UI-16 — Inline Image Title
 
-**Category:** 文字動效 / Text & Type
+**Category:** Text & Type
 
 ## Effect
 

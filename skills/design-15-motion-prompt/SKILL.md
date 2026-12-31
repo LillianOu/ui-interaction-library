@@ -4,7 +4,7 @@ description: Use when you know the look or movement you want but not its name (m
 ---
 # Design-15 — Motion Prompt
 
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [showheyohtaki/motion-prompt](https://github.com/showheyohtaki/motion-prompt) `motion-prompt` (MIT: free to use, change and share, including commercially, as long as the licence notice is kept)
 **Gallery:** https://showheyohtaki.github.io/motion-prompt/
 

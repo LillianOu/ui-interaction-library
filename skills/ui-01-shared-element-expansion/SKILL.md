@@ -1,10 +1,10 @@
 ---
 name: ui-01-shared-element-expansion
-description: Use when opening a list item, card or thumbnail into a detail view. Shared Element Expansion (共享元素展開) UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
+description: Use when opening a list item, card or thumbnail into a detail view. Shared Element Expansion UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
 ---
-# UI-01 — 共享元素展開 / Shared Element Expansion
+# UI-01 — Shared Element Expansion
 
-**Category:** 導覽與視圖 / Navigation & Views
+**Category:** Navigation & Views
 
 ## Effect
 

@@ -1,10 +1,10 @@
 ---
 name: ui-22-split-view
-description: Use when a page has two stacked panes (for example a map or hero above and a list below) and people should drag a horizontal handle to resize them, with content re-laying out and the divider snapping to one of three set ratios. Split View (拖動分屏比例) recipe with keyboard, touch and reduced-motion handling.
+description: Use when a page has two stacked panes (for example a map or hero above and a list below) and people should drag a horizontal handle to resize them, with content re-laying out and the divider snapping to one of three set ratios. Split View recipe with keyboard, touch and reduced-motion handling.
 ---
-# UI-22 — 拖動分屏比例 / Split View
+# UI-22 — Split View
 
-**Category:** 網格與面板 / Grids & Panels
+**Category:** Grids & Panels
 
 ## Effect
 

@@ -1,10 +1,10 @@
 ---
 name: ui-20-folder-tabs
-description: Use when a small set of sections should look like physical folders stacked front to back with only their top tabs showing, and choosing a tab pulls that folder to the front. Folder Tabs (檔案夾標籤頁) recipe built on accessible tab semantics with reduced-motion handling.
+description: Use when a small set of sections should look like physical folders stacked front to back with only their top tabs showing, and choosing a tab pulls that folder to the front. Folder Tabs recipe built on accessible tab semantics with reduced-motion handling.
 ---
-# UI-20 — 檔案夾標籤頁 / Folder Tabs
+# UI-20 — Folder Tabs
 
-**Category:** 導覽與視圖 / Navigation & Views
+**Category:** Navigation & Views
 
 ## Effect
 

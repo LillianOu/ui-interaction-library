@@ -1,10 +1,10 @@
 ---
 name: ui-43-liquid-glass
-description: Use when a sidebar menu, tab bar or segmented control should mark the selected item with a see-through glass capsule that stretches like a water drop as it slides to the new item, then springs back. Liquid Glass (液態玻璃) recipe with a two-edge stretch, glass layers, keyboard support and reduced-motion handling.
+description: Use when a sidebar menu, tab bar or segmented control should mark the selected item with a see-through glass capsule that stretches like a water drop as it slides to the new item, then springs back. Liquid Glass recipe with a two-edge stretch, glass layers, keyboard support and reduced-motion handling.
 ---
-# UI-43 — 液態玻璃 / Liquid Glass
+# UI-43 — Liquid Glass
 
-**Category:** 導覽與視圖 / Navigation & Views
+**Category:** Navigation & Views
 
 ## Effect
 
@@ -46,9 +46,9 @@ Timing follows UI-25 Easing & Timing; the settle uses UI-26 Spring.
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Give the menu a Liquid Glass selection: the selected item sits on a translucent glass capsule that stretches like a water drop when it moves to the new item, then springs back. | 菜單選中項用半透明玻璃膠囊做底（液態玻璃 Liquid Glass），切換時像水滴一樣拉長流過去再回彈。 |
+| English prompt line |
+| --- |
+| Give the menu a Liquid Glass selection: the selected item sits on a translucent glass capsule that stretches like a water drop when it moves to the new item, then springs back. |
 
 ## Copy-ready English prompt
 

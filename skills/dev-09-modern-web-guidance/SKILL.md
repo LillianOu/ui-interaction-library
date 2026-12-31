@@ -4,7 +4,7 @@ description: Use when a coding agent is about to build or modernise a web page, 
 ---
 # Dev-09 — Modern Web Guidance
 
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [GoogleChrome/modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) `modern-web-guidance` (Apache-2.0)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

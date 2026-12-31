@@ -1,10 +1,10 @@
 ---
 name: ui-23-dashboard-nav-patterns
-description: Use when building or restyling an admin panel, dashboard or back-office app and the menu looks generic; pick one of six named navigation patterns (transparent nav, right rail, expanding tab, title as nav, icon rail with tooltips, quick actions) and prompt for it by its design term. Dashboard Nav Patterns (後台菜單六式) recipe with keyboard, touch and reduced-motion handling.
+description: Use when building or restyling an admin panel, dashboard or back-office app and the menu looks generic; pick one of six named navigation patterns (transparent nav, right rail, expanding tab, title as nav, icon rail with tooltips, quick actions) and prompt for it by its design term. Dashboard Nav Patterns recipe with keyboard, touch and reduced-motion handling.
 ---
-# UI-23 — 後台菜單六式 / Dashboard Nav Patterns
+# UI-23 — Dashboard Nav Patterns
 
-**Category:** 導覽與視圖 / Navigation & Views
+**Category:** Navigation & Views
 
 ## Effect
 
@@ -14,14 +14,14 @@ The menu stops looking like a default sidebar. Each of the six patterns changes 
 
 Use when a dashboard, admin, analytics, CRM, logistics, booking or internal-tool screen needs a more considered navigation. Choose one pattern per product; do not mix several on one screen except 06, which pairs with any icon rail. This skill is an interaction recipe, not an existing code component.
 
-| No. | Term | 中文 | Best for | Key spec |
-| --- | --- | --- | --- | --- |
-| 01 | Transparent Nav | 透明頂欄 | First screen with a gradient, photo or tinted background | Bar background 0%, no divider, active item is a frosted glass pill |
-| 02 | Right Rail | 右側豎軌 | Boards, calendars and kanban that need the full left width | Full-height rail on the right, ~60px, bright brand fill, active item dark rounded tile, "New" pinned on top |
-| 03 | Expanding Tab | 當前項展開文字 | Top bar with more destinations than labels can fit | Icons only; the active item widens (~126px) to show its label; spring width transition |
-| 04 | Title as Nav | 圖標菜單配大標題 | Data-heavy pages where people lose track of where they are | Icon rail ~60px; the current page name becomes a ~40px page title with a scope picker beside it; title swaps when the icon changes |
-| 05 | Icon Rail + Tooltip | 圖標軌加懸停提示 | Many sections, power users, dense dashboards | Icon rail ~72–92px, label tooltip on the right on hover or focus, icons grouped by dividers |
-| 06 | Quick Actions | 快捷操作 | Frequent tasks that should not need a page change | Column of round buttons beside the menu, the most-used one in the primary colour, runs in place |
+| No. | Term | Best for | Key spec |
+| --- | --- | --- | --- |
+| 01 | Transparent Nav | First screen with a gradient, photo or tinted background | Bar background 0%, no divider, active item is a frosted glass pill |
+| 02 | Right Rail | Boards, calendars and kanban that need the full left width | Full-height rail on the right, ~60px, bright brand fill, active item dark rounded tile, "New" pinned on top |
+| 03 | Expanding Tab | Top bar with more destinations than labels can fit | Icons only; the active item widens (~126px) to show its label; spring width transition |
+| 04 | Title as Nav | Data-heavy pages where people lose track of where they are | Icon rail ~60px; the current page name becomes a ~40px page title with a scope picker beside it; title swaps when the icon changes |
+| 05 | Icon Rail + Tooltip | Many sections, power users, dense dashboards | Icon rail ~72–92px, label tooltip on the right on hover or focus, icons grouped by dividers |
+| 06 | Quick Actions | Frequent tasks that should not need a page change | Column of round buttons beside the menu, the most-used one in the primary colour, runs in place |
 
 ## Interaction contract
 
@@ -52,14 +52,14 @@ Use when a dashboard, admin, analytics, CRM, logistics, booking or internal-tool
 
 Name the pattern in the prompt; the term is what steers the AI tool. Short prompts, written for this library:
 
-| No. | English prompt line | 中文提示詞 |
-| --- | --- | --- |
-| 01 | Make the top bar a Transparent Nav: no background and no divider, labels sit straight on the page background, the current item gets a semi-transparent white rounded pill. | 導航改成透明頂欄（Transparent Nav）：不要底色和分隔線，文字直接放在頁面背景上，當前項加半透明白色圓角底。 |
-| 02 | Move the main navigation to a Right Rail: a full-height vertical icon rail on the right in a bright brand colour, the current item on a dark rounded tile, the New button pinned at the top. | 主導航移到右側豎軌（Right Rail）：通高的直向圖標軌，整條用亮色，當前項用深色圓角底，新建按鈕固定在頂部。 |
-| 03 | Make the top navigation an Expanding Tab group: icons only, the current item expands to show its label, and the width changes with a spring ease. | 頂部導航做成展開式圖標組（Expanding Tab）：只放圖標，當前項展開顯示文字，寬度變化用彈性緩動。 |
-| 04 | Use Title as Nav: collapse the sidebar to an icon rail, show the current page name as a large page title with a scope picker beside it, and swap the title when the icon changes. | 用大標題當導航（Title as Nav）：側邊欄收成純圖標軌，當前頁名放大成頁面大標題，旁邊接範圍選擇，切換圖標時標題同步更換。 |
-| 05 | Make the sidebar an Icon Rail with tooltips: icons only, a label tooltip opens to the right on hover and focus, and dividers split the icons into groups. | 側邊欄做成圖標軌（Icon Rail）：只放圖標，懸停或聚焦時右側彈出文字提示（Tooltip），用分隔線把圖標分組。 |
-| 06 | Add a Quick Actions column beside the menu: round buttons stacked vertically, the most-used one in the primary colour, each runs in place without leaving the page. | 菜單旁加一列快捷操作（Quick Actions）：圓形按鈕縱向排列，最常用的一個用主色，點擊直接執行，不跳轉頁面。 |
+| No. | English prompt line |
+| --- | --- |
+| 01 | Make the top bar a Transparent Nav: no background and no divider, labels sit straight on the page background, the current item gets a semi-transparent white rounded pill. |
+| 02 | Move the main navigation to a Right Rail: a full-height vertical icon rail on the right in a bright brand colour, the current item on a dark rounded tile, the New button pinned at the top. |
+| 03 | Make the top navigation an Expanding Tab group: icons only, the current item expands to show its label, and the width changes with a spring ease. |
+| 04 | Use Title as Nav: collapse the sidebar to an icon rail, show the current page name as a large page title with a scope picker beside it, and swap the title when the icon changes. |
+| 05 | Make the sidebar an Icon Rail with tooltips: icons only, a label tooltip opens to the right on hover and focus, and dividers split the icons into groups. |
+| 06 | Add a Quick Actions column beside the menu: round buttons stacked vertically, the most-used one in the primary colour, each runs in place without leaving the page. |
 
 ## Acceptance criteria
 

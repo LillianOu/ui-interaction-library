@@ -5,7 +5,7 @@ description: "Use when Lillian asks to make, caption or rebuild a Sena & Pudding
 
 # Video-05 — Sena & Pudding Reel Builder
 
-**Category:** 工具庫 / Tool Library · 影片與媒體 / Video & Media
+**Category:** Tool Library · Video & Media
 
 Vertical English-learning reels: Pudding (kitten, left) says a simple phrase, Sena (girl, right) says the polished version. One episode = four 15-second clips + end card, about 63 seconds. Lillian prepares the clips; this skill adds captions, hearts and music and writes the finished video.
 

@@ -8,9 +8,9 @@ Every skill AARVO uses, in one place, sorted by category. Each entry is a self-c
 Skill Library
 ├── 1. UI Library        effects you put into pages and apps       UI-01 … UI-44
 ├── 2. Tool Library      tools you use to make things
-│   ├── Design                                                      Design-01 … Design-21
+│   ├── Design                                                      Design-01 … Design-23
 │   ├── Dev & Workflow                                              Dev-01 … Dev-15
-│   ├── Video & Media                                               Video-01 … Video-09
+│   ├── Video & Media                                               Video-01 … Video-10
 │   ├── Content & Social                                            Content-01 … Content-02
 │   └── Music                                                       Music-01 … Music-02
 ├── 3. Learning Library  learning from books, courses and talks     Learning-01
@@ -19,140 +19,140 @@ Skill Library
 
 Each category numbers its own skills from 01, and a new skill takes the next number in its category. Folders are named after the ID (for example `skills/design-01-wireframer/`) and sit flat in `skills/` so AI tools can find them. Tools keep their real names.
 
-## 1. UI Library / UI 介面庫
+## 1. UI Library
 
 Reusable interactions and motion effects. Each is an implementation recipe with accessibility and fallback rules and a copy-ready prompt, not finished code. Every one has a live demo (see [Live demo](#live-demo)).
 
 | Shelf | Categories |
 | --- | --- |
-| 版面 / Layout | 導覽與視圖 Navigation & Views (7) · 網格與面板 Grids & Panels (5) |
-| 元件 / Components | 輸入與控制 Inputs & Controls (5) · 回饋與載入 Feedback & Loading (3) |
-| 動效 / Motion | 動效基礎 Motion Foundations (3) · 滾動動效 Scroll (5) · 游標與懸停 Cursor & Hover (7) · 文字動效 Text & Type (5) · 氛圍與吸睛 Ambient & Attention (4) |
+| Layout | Navigation & Views (7) · Grids & Panels (5) |
+| Components | Inputs & Controls (5) · Feedback & Loading (3) |
+| Motion | Motion Foundations (3) · Scroll (5) · Cursor & Hover (7) · Text & Type (5) · Ambient & Attention (4) |
 
-### 版面 / Layout
+### Layout
 
 How the page is arranged and how you move around it.
 
-#### 導覽與視圖 / Navigation & Views
+#### Navigation & Views
 
 Moving between views and pages: expanding cards, sheets, tabs, menus, carousels.
 
-| No. | 中文 | English | Trigger | Skill |
-| --- | --- | --- | --- | --- |
-| UI-01 | 共享元素展開 | Shared Element Expansion | Tap | [`ui-01-shared-element-expansion`](skills/ui-01-shared-element-expansion/SKILL.md) |
-| UI-07 | 拖曳展開與收合 | Drag to Expand & Collapse | Drag | [`ui-07-drag-to-expand-and-collapse`](skills/ui-07-drag-to-expand-and-collapse/SKILL.md) |
-| UI-20 | 檔案夾標籤頁 | Folder Tabs | Tap / keyboard | [`ui-20-folder-tabs`](skills/ui-20-folder-tabs/SKILL.md) |
-| UI-23 | 後台菜單六式 | Dashboard Nav Patterns (Transparent Nav · Right Rail · Expanding Tab · Title as Nav · Icon Rail · Quick Actions) | Tap / keyboard | [`ui-23-dashboard-nav-patterns`](skills/ui-23-dashboard-nav-patterns/SKILL.md) |
-| UI-24 | 卡片展開輪播 | Card-to-Hero Carousel | Click / tap / swipe | [`ui-24-card-to-hero-carousel`](skills/ui-24-card-to-hero-carousel/SKILL.md) |
-| UI-43 | 液態玻璃 | Liquid Glass | Tap / keyboard | [`ui-43-liquid-glass`](skills/ui-43-liquid-glass/SKILL.md) |
-| UI-44 | 玻璃停靠欄 | Glass Dock | Hover / drag / keyboard | [`ui-44-glass-dock`](skills/ui-44-glass-dock/SKILL.md) |
+| No. | Name | Trigger | Skill |
+| --- | --- | --- | --- |
+| UI-01 | Shared Element Expansion | Tap | [`ui-01-shared-element-expansion`](skills/ui-01-shared-element-expansion/SKILL.md) |
+| UI-07 | Drag to Expand & Collapse | Drag | [`ui-07-drag-to-expand-and-collapse`](skills/ui-07-drag-to-expand-and-collapse/SKILL.md) |
+| UI-20 | Folder Tabs | Tap / keyboard | [`ui-20-folder-tabs`](skills/ui-20-folder-tabs/SKILL.md) |
+| UI-23 | Dashboard Nav Patterns (Transparent Nav · Right Rail · Expanding Tab · Title as Nav · Icon Rail · Quick Actions) | Tap / keyboard | [`ui-23-dashboard-nav-patterns`](skills/ui-23-dashboard-nav-patterns/SKILL.md) |
+| UI-24 | Card-to-Hero Carousel | Click / tap / swipe | [`ui-24-card-to-hero-carousel`](skills/ui-24-card-to-hero-carousel/SKILL.md) |
+| UI-43 | Liquid Glass | Tap / keyboard | [`ui-43-liquid-glass`](skills/ui-43-liquid-glass/SKILL.md) |
+| UI-44 | Glass Dock | Hover / drag / keyboard | [`ui-44-glass-dock`](skills/ui-44-glass-dock/SKILL.md) |
 
-#### 網格與面板 / Grids & Panels
+#### Grids & Panels
 
 Arranging and rearranging content: reorderable lists, reflowing grids, columns, rails, resizable splits.
 
-| No. | 中文 | English | Trigger | Skill |
-| --- | --- | --- | --- | --- |
-| UI-06 | 拖曳排序 | Drag to Reorder | Drag | [`ui-06-drag-to-reorder`](skills/ui-06-drag-to-reorder/SKILL.md) |
-| UI-17 | 點一格撐成通欄 | Expanding Grid | Tap / click | [`ui-17-expanding-grid`](skills/ui-17-expanding-grid/SKILL.md) |
-| UI-18 | 兩列錯速滾動 | Offset Columns | Scroll | [`ui-18-offset-columns`](skills/ui-18-offset-columns/SKILL.md) |
-| UI-19 | 左欄日期吸頂 | Sticky Date Rail | Scroll | [`ui-19-sticky-date-rail`](skills/ui-19-sticky-date-rail/SKILL.md) |
-| UI-22 | 拖動分屏比例 | Split View | Drag / keyboard | [`ui-22-split-view`](skills/ui-22-split-view/SKILL.md) |
+| No. | Name | Trigger | Skill |
+| --- | --- | --- | --- |
+| UI-06 | Drag to Reorder | Drag | [`ui-06-drag-to-reorder`](skills/ui-06-drag-to-reorder/SKILL.md) |
+| UI-17 | Expanding Grid | Tap / click | [`ui-17-expanding-grid`](skills/ui-17-expanding-grid/SKILL.md) |
+| UI-18 | Offset Columns | Scroll | [`ui-18-offset-columns`](skills/ui-18-offset-columns/SKILL.md) |
+| UI-19 | Sticky Date Rail | Scroll | [`ui-19-sticky-date-rail`](skills/ui-19-sticky-date-rail/SKILL.md) |
+| UI-22 | Split View | Drag / keyboard | [`ui-22-split-view`](skills/ui-22-split-view/SKILL.md) |
 
-### 元件 / Components
+### Components
 
 Things people touch, and what they get back.
 
-#### 輸入與控制 / Inputs & Controls
+#### Inputs & Controls
 
 Entering or choosing a value: fields, pickers, sliders, steppers, swipes.
 
-| No. | 中文 | English | Trigger | Skill |
-| --- | --- | --- | --- | --- |
-| UI-02 | 彈性數值調節 | Elastic Value Adjustment | Drag | [`ui-02-elastic-value-adjustment`](skills/ui-02-elastic-value-adjustment/SKILL.md) |
-| UI-03 | 滑動選擇 | Swipe Selection | Swipe | [`ui-03-swipe-selection`](skills/ui-03-swipe-selection/SKILL.md) |
-| UI-05 | 浮動標籤 | Floating Label | Type | [`ui-05-floating-label`](skills/ui-05-floating-label/SKILL.md) |
-| UI-21 | 圓泡堆疊選擇 | Bubble Picker | Tap / keyboard | [`ui-21-bubble-picker`](skills/ui-21-bubble-picker/SKILL.md) |
-| UI-42 | 新擬態元件六式 | Neumorphic Controls (Light Switch · Thermostat Dial · Media Player · File Upload · Booking · Quantity Stepper) | Press / drag / keyboard | [`ui-42-neumorphic-controls`](skills/ui-42-neumorphic-controls/SKILL.md) |
+| No. | Name | Trigger | Skill |
+| --- | --- | --- | --- |
+| UI-02 | Elastic Value Adjustment | Drag | [`ui-02-elastic-value-adjustment`](skills/ui-02-elastic-value-adjustment/SKILL.md) |
+| UI-03 | Swipe Selection | Swipe | [`ui-03-swipe-selection`](skills/ui-03-swipe-selection/SKILL.md) |
+| UI-05 | Floating Label | Type | [`ui-05-floating-label`](skills/ui-05-floating-label/SKILL.md) |
+| UI-21 | Bubble Picker | Tap / keyboard | [`ui-21-bubble-picker`](skills/ui-21-bubble-picker/SKILL.md) |
+| UI-42 | Neumorphic Controls (Light Switch · Thermostat Dial · Media Player · File Upload · Booking · Quantity Stepper) | Press / drag / keyboard | [`ui-42-neumorphic-controls`](skills/ui-42-neumorphic-controls/SKILL.md) |
 
-#### 回饋與載入 / Feedback & Loading
+#### Feedback & Loading
 
 Confirming actions and showing loading, success, error or progress.
 
-| No. | 中文 | English | Trigger | Skill |
-| --- | --- | --- | --- | --- |
-| UI-04 | 動態狀態切換 | Animated State Transition | Tap | [`ui-04-animated-state-transition`](skills/ui-04-animated-state-transition/SKILL.md) |
-| UI-08 | 飛向目標的回饋 | Fly-to-Target Feedback | Tap | [`ui-08-fly-to-target-feedback`](skills/ui-08-fly-to-target-feedback/SKILL.md) |
-| UI-40 | 流光 | Shimmer | Loading / ambient | [`ui-40-shimmer`](skills/ui-40-shimmer/SKILL.md) |
+| No. | Name | Trigger | Skill |
+| --- | --- | --- | --- |
+| UI-04 | Animated State Transition | Tap | [`ui-04-animated-state-transition`](skills/ui-04-animated-state-transition/SKILL.md) |
+| UI-08 | Fly-to-Target Feedback | Tap | [`ui-08-fly-to-target-feedback`](skills/ui-08-fly-to-target-feedback/SKILL.md) |
+| UI-40 | Shimmer | Loading / ambient | [`ui-40-shimmer`](skills/ui-40-shimmer/SKILL.md) |
 
-### 動效 / Motion
+### Motion
 
 Motion grouped by what triggers it. Start with Motion Foundations: its timing rules apply to every other entry.
 
-#### 動效基礎 / Motion Foundations
+#### Motion Foundations
 
 The rules behind all motion: easing, duration, spring physics, stagger.
 
-| No. | 中文 | English | Trigger | Skill |
-| --- | --- | --- | --- | --- |
-| UI-25 | 緩動與時長 | Easing & Timing | Every animation | [`ui-25-easing-and-timing`](skills/ui-25-easing-and-timing/SKILL.md) |
-| UI-26 | 彈性 | Spring | Any state change | [`ui-26-spring`](skills/ui-26-spring/SKILL.md) |
-| UI-27 | 錯峰 | Stagger | Group entrance | [`ui-27-stagger`](skills/ui-27-stagger/SKILL.md) |
+| No. | Name | Trigger | Skill |
+| --- | --- | --- | --- |
+| UI-25 | Easing & Timing | Every animation | [`ui-25-easing-and-timing`](skills/ui-25-easing-and-timing/SKILL.md) |
+| UI-26 | Spring | Any state change | [`ui-26-spring`](skills/ui-26-spring/SKILL.md) |
+| UI-27 | Stagger | Group entrance | [`ui-27-stagger`](skills/ui-27-stagger/SKILL.md) |
 
-#### 滾動動效 / Scroll
+#### Scroll
 
 Effects driven by scrolling: pinned stories, parallax, reveals, scroll-scrubbed transitions.
 
-| No. | 中文 | English | Trigger | Skill |
-| --- | --- | --- | --- | --- |
-| UI-10 | 滾動螺旋流動 | Scroll-driven Helix Flow | Scroll | [`ui-10-scroll-helix-flow`](skills/ui-10-scroll-helix-flow/SKILL.md) |
-| UI-12 | 滾動漩渦轉場 | Scroll-driven Vortex Transit | Scroll | [`ui-12-scroll-vortex-transit`](skills/ui-12-scroll-vortex-transit/SKILL.md) |
-| UI-28 | 滾動敘事 | Scroll Storytelling | Scroll | [`ui-28-scroll-storytelling`](skills/ui-28-scroll-storytelling/SKILL.md) |
-| UI-29 | 視差滾動 | Parallax | Scroll | [`ui-29-parallax`](skills/ui-29-parallax/SKILL.md) |
-| UI-30 | 滾動出現 | Scroll Reveal | In view | [`ui-30-scroll-reveal`](skills/ui-30-scroll-reveal/SKILL.md) |
+| No. | Name | Trigger | Skill |
+| --- | --- | --- | --- |
+| UI-10 | Scroll-driven Helix Flow | Scroll | [`ui-10-scroll-helix-flow`](skills/ui-10-scroll-helix-flow/SKILL.md) |
+| UI-12 | Scroll-driven Vortex Transit | Scroll | [`ui-12-scroll-vortex-transit`](skills/ui-12-scroll-vortex-transit/SKILL.md) |
+| UI-28 | Scroll Storytelling | Scroll | [`ui-28-scroll-storytelling`](skills/ui-28-scroll-storytelling/SKILL.md) |
+| UI-29 | Parallax | Scroll | [`ui-29-parallax`](skills/ui-29-parallax/SKILL.md) |
+| UI-30 | Scroll Reveal | In view | [`ui-30-scroll-reveal`](skills/ui-30-scroll-reveal/SKILL.md) |
 
-#### 游標與懸停 / Cursor & Hover
+#### Cursor & Hover
 
 Effects that follow or react to the pointer: glows, tilts, magnetic pulls, lifts, cursor-driven heroes.
 
-| No. | 中文 | English | Trigger | Skill |
-| --- | --- | --- | --- | --- |
-| UI-09 | 游標流光 | Cursor-driven Luminous Flow | Cursor | [`ui-09-cursor-luminous-flow`](skills/ui-09-cursor-luminous-flow/SKILL.md) |
-| UI-13 | 滑過開門綻放 | Hover-triggered Door Bloom | Hover / focus | [`ui-13-hover-door-bloom`](skills/ui-13-hover-door-bloom/SKILL.md) |
-| UI-14 | 游標驅動的動態主視覺 | Cursor-driven Animated Hero | Cursor / drag | [`ui-14-cursor-driven-hero`](skills/ui-14-cursor-driven-hero/SKILL.md) |
-| UI-31 | 聚光 | Spotlight | Pointer move / focus | [`ui-31-spotlight`](skills/ui-31-spotlight/SKILL.md) |
-| UI-32 | 3D 傾斜 | Tilt | Pointer move / drag | [`ui-32-tilt`](skills/ui-32-tilt/SKILL.md) |
-| UI-33 | 磁吸 | Magnetic | Pointer near | [`ui-33-magnetic`](skills/ui-33-magnetic/SKILL.md) |
-| UI-34 | 懸停上浮 | Hover Lift | Hover / focus | [`ui-34-hover-lift`](skills/ui-34-hover-lift/SKILL.md) |
+| No. | Name | Trigger | Skill |
+| --- | --- | --- | --- |
+| UI-09 | Cursor-driven Luminous Flow | Cursor | [`ui-09-cursor-luminous-flow`](skills/ui-09-cursor-luminous-flow/SKILL.md) |
+| UI-13 | Hover-triggered Door Bloom | Hover / focus | [`ui-13-hover-door-bloom`](skills/ui-13-hover-door-bloom/SKILL.md) |
+| UI-14 | Cursor-driven Animated Hero | Cursor / drag | [`ui-14-cursor-driven-hero`](skills/ui-14-cursor-driven-hero/SKILL.md) |
+| UI-31 | Spotlight | Pointer move / focus | [`ui-31-spotlight`](skills/ui-31-spotlight/SKILL.md) |
+| UI-32 | Tilt | Pointer move / drag | [`ui-32-tilt`](skills/ui-32-tilt/SKILL.md) |
+| UI-33 | Magnetic | Pointer near | [`ui-33-magnetic`](skills/ui-33-magnetic/SKILL.md) |
+| UI-34 | Hover Lift | Hover / focus | [`ui-34-hover-lift`](skills/ui-34-hover-lift/SKILL.md) |
 
-#### 文字動效 / Text & Type
+#### Text & Type
 
 Headlines and numbers that move: knockout and inline-image type, scramble, typewriter, count up.
 
-| No. | 中文 | English | Trigger | Skill |
-| --- | --- | --- | --- | --- |
-| UI-15 | 鏤空大標題 | Knockout Title | Scroll | [`ui-15-knockout-title`](skills/ui-15-knockout-title/SKILL.md) |
-| UI-16 | 標題嵌小圖 | Inline Image Title | Tap / click | [`ui-16-inline-image-title`](skills/ui-16-inline-image-title/SKILL.md) |
-| UI-35 | 亂碼解碼 | Scramble Text | In view / hover | [`ui-35-scramble-text`](skills/ui-35-scramble-text/SKILL.md) |
-| UI-36 | 打字機 | Typewriter | In view / loop | [`ui-36-typewriter`](skills/ui-36-typewriter/SKILL.md) |
-| UI-37 | 數字滾動 | Count Up | In view | [`ui-37-count-up`](skills/ui-37-count-up/SKILL.md) |
+| No. | Name | Trigger | Skill |
+| --- | --- | --- | --- |
+| UI-15 | Knockout Title | Scroll | [`ui-15-knockout-title`](skills/ui-15-knockout-title/SKILL.md) |
+| UI-16 | Inline Image Title | Tap / click | [`ui-16-inline-image-title`](skills/ui-16-inline-image-title/SKILL.md) |
+| UI-35 | Scramble Text | In view / hover | [`ui-35-scramble-text`](skills/ui-35-scramble-text/SKILL.md) |
+| UI-36 | Typewriter | In view / loop | [`ui-36-typewriter`](skills/ui-36-typewriter/SKILL.md) |
+| UI-37 | Count Up | In view | [`ui-37-count-up`](skills/ui-37-count-up/SKILL.md) |
 
-#### 氛圍與吸睛 / Ambient & Attention
+#### Ambient & Attention
 
 Self-running motion that sets a mood or points at one thing: floating scenes, border beams, marquees.
 
-| No. | 中文 | English | Trigger | Skill |
-| --- | --- | --- | --- | --- |
-| UI-11 | 沉浸式漂浮 | Immersive Float | Click / tap | [`ui-11-immersive-float`](skills/ui-11-immersive-float/SKILL.md) |
-| UI-38 | 邊緣流光 | Border Beam | Ambient loop | [`ui-38-border-beam`](skills/ui-38-border-beam/SKILL.md) |
-| UI-39 | 跑馬燈 | Marquee | Ambient loop | [`ui-39-marquee`](skills/ui-39-marquee/SKILL.md) |
-| UI-41 | ASCII 鯊魚海洋 | ASCII Sharks | Ambient loop / pointer | [`ui-41-ascii-sharks`](skills/ui-41-ascii-sharks/SKILL.md) |
+| No. | Name | Trigger | Skill |
+| --- | --- | --- | --- |
+| UI-11 | Immersive Float | Click / tap | [`ui-11-immersive-float`](skills/ui-11-immersive-float/SKILL.md) |
+| UI-38 | Border Beam | Ambient loop | [`ui-38-border-beam`](skills/ui-38-border-beam/SKILL.md) |
+| UI-39 | Marquee | Ambient loop | [`ui-39-marquee`](skills/ui-39-marquee/SKILL.md) |
+| UI-41 | ASCII Sharks | Ambient loop / pointer | [`ui-41-ascii-sharks`](skills/ui-41-ascii-sharks/SKILL.md) |
 
-## 2. Tool Library / 工具庫
+## 2. Tool Library
 
 Tools you use to make things. Most are guides to someone else's open-source tool: they explain when to use it and how to install it, credit the original and copy none of its text. Design-12, Video-01, Video-04 and Video-05 are Lilian's own tested workflows.
 
-### Design / 設計
+### Design
 
 In workflow order.
 
@@ -179,8 +179,10 @@ In workflow order.
 | Design-19 | [Compositor](skills/design-19-compositor/SKILL.md) | Free open-source Photoshop alternative for Mac: layers, masks, adjustments, retouching, PSD import; AI agents can build layered .comp projects live |
 | Design-20 | [reanimate](skills/design-20-reanimate/SKILL.md) | Rebuild an animation from a live site, screen recording, mp4, gif or Lottie in your own code, checked against the original frame by frame |
 | Design-21 | [Character Sheet Builder](skills/design-21-character-sheet-builder/SKILL.md) | Consistent character reference sheets from an image or description: hero, turnaround, 12 expressions, 12 poses, details and palette |
+| Design-22 | [Emil Kowalski's design skills](skills/design-22-emil-kowalski-skills/SKILL.md) | Better animation and interface decisions: when to animate, timing, gestures, choreography, motion review and stress-testing |
+| Design-23 | [Impeccable](skills/design-23-impeccable/SKILL.md) | Design without the generic AI look, then critique, audit and polish it with named commands |
 
-### Dev & Workflow / 開發與工作流
+### Dev & Workflow
 
 | No. | Skill | Job |
 | --- | --- | --- |
@@ -191,7 +193,7 @@ In workflow order.
 | Dev-05 | [agent-browser](skills/dev-05-agent-browser/SKILL.md) | Drive a real browser from a coding agent |
 | Dev-06 | [Reddit Automation](skills/dev-06-reddit-automation/SKILL.md) | Find real demand on Reddit and draft honest, disclosed replies |
 | Dev-07 | [Playwright CLI](skills/dev-07-playwright-cli/SKILL.md) | Test a site in a real browser, record a walkthrough video, save the flow as a rerunnable test |
-| Dev-08 | [BettaFish (微舆)](skills/dev-08-bettafish/SKILL.md) | Multi-agent research reports on what people say about a brand or topic across news and social media |
+| Dev-08 | [BettaFish](skills/dev-08-bettafish/SKILL.md) | Multi-agent research reports on what people say about a brand or topic across news and social media |
 | Dev-09 | [Modern Web Guidance](skills/dev-09-modern-web-guidance/SKILL.md) | Make the agent use modern, accessible browser features instead of old workarounds |
 | Dev-10 | [security-audit-skill](skills/dev-10-security-audit-skill/SKILL.md) | Security check of an app before launch or sale, with verified findings |
 | Dev-11 | [Matt Pocock Skills](skills/dev-11-matt-pocock-skills/SKILL.md) | Plan, prototype, debug, review, learn and hand over: to-spec, prototype, diagnosing-bugs, code-review, teach, handoff |
@@ -200,7 +202,7 @@ In workflow order.
 | Dev-14 | [Obscura](skills/dev-14-obscura/SKILL.md) | Light browser for agents that reads many pages as clean Markdown |
 | Dev-15 | [graphify](skills/dev-15-graphify/SKILL.md) | Turn a large project folder (code, docs, PDFs, images, video) into a knowledge graph agents can query instead of reading every file |
 
-### Video & Media / 影片與媒體
+### Video & Media
 
 | No. | Skill | Job |
 | --- | --- | --- |
@@ -213,8 +215,9 @@ In workflow order.
 | Video-07 | [Remotion Skills (official)](skills/video-07-remotion-skills/SKILL.md) | Build, preview and render any custom Remotion video; fix Remotion code. Remotion License applies |
 | Video-08 | [VoiceStudio](skills/video-08-voicestudio/SKILL.md) | Voiceovers, dubbing, transcripts and audiobooks on your own computer |
 | Video-09 | [AI Video Prompt Director](skills/video-09-ai-video-prompt-director/SKILL.md) | One sentence or reference image → timed storyboard and a copy-ready prompt for Muse Video, Veo, Kling and similar |
+| Video-10 | [OpenMontage](skills/video-10-openmontage/SKILL.md) | Whole video productions run by an AI agent: research, script, voice, footage, captions and render; also clips, dubbing and stock-footage montages |
 
-### Content & Social / 內容與社群
+### Content & Social
 
 Planning and writing posts for social platforms. These write; you post.
 
@@ -223,7 +226,7 @@ Planning and writing posts for social platforms. These write; you post.
 | Content-01 | [instagram-agent-skill](skills/content-01-instagram-agent-skill/SKILL.md) | Fourteen Instagram skills: Reel hooks and scripts, captions, carousels, stories, replies, DMs, profile, plan, audit (English) |
 | Content-02 | [Sherlock](skills/content-02-sherlock/SKILL.md) | Check which social sites already have your brand handle |
 
-### Music / 音樂
+### Music
 
 Writing songs for AI music tools. Use Music-01 for the lyrics, then Music-02 for the style prompt.
 
@@ -232,15 +235,15 @@ Writing songs for AI music tools. Use Music-01 for the lyrics, then Music-02 for
 | Music-01 | [Suno Lyric Weaver](skills/music-01-suno-lyric-weaver/SKILL.md) | Rhymed, hook-first Suno lyrics with section tags; built for Mandarin |
 | Music-02 | [Suno Style Prompt](skills/music-02-suno-style-prompt/SKILL.md) | Suno Style prompt: genre blend, BPM, instruments, vocal, mood, exclusions, A/B variants |
 
-## 3. Learning Library / 學習庫
+## 3. Learning Library
 
 Turning books, courses, talks and podcasts into knowledge you can use.
 
 | No. | Skill | Job |
 | --- | --- | --- |
-| Learning-01 | [cangjie-skill (仓颉)](skills/learning-01-cangjie-skill/SKILL.md) | Distil a book, course or transcript into tested, reusable Claude skills plus a digest |
+| Learning-01 | [cangjie-skill](skills/learning-01-cangjie-skill/SKILL.md) | Distil a book, course or transcript into tested, reusable Claude skills plus a digest |
 
-## 4. References / 參考
+## 4. References
 
 Links to check, not skills.
 
@@ -251,9 +254,9 @@ Links to check, not skills.
 | Category | Next |
 | --- | --- |
 | UI | UI-45 |
-| Design | Design-22 |
+| Design | Design-24 |
 | Dev & Workflow | Dev-16 |
-| Video & Media | Video-10 |
+| Video & Media | Video-11 |
 | Content & Social | Content-03 |
 | Music | Music-03 |
 | Learning | Learning-02 |

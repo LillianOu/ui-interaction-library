@@ -2,9 +2,9 @@
 name: dev-08-bettafish
 description: Use when you want a researched report on what people are saying about a brand, product, topic or market across news and social media, especially Chinese platforms. BettaFish routes to 666ghj's BettaFish multi-agent public-opinion analysis app.
 ---
-# Dev-08 — BettaFish (微舆)
+# Dev-08 — BettaFish
 
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [666ghj/BettaFish](https://github.com/666ghj/BettaFish) (GPL-2.0)
 
 > This skill is a guide, not a copy. It explains when to use an external tool, how to install it and how to get good results. It contains none of the original's text or code; install the original to use it.

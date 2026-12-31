@@ -4,7 +4,7 @@ description: Use when a coding agent needs to read many web pages quickly as cle
 ---
 # Dev-14 — Obscura
 
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) Obscura (Apache-2.0)
 
 > This skill is a guide, not a copy. It explains when to use an external tool, how to install it and how to get good results. It contains none of the original's text.

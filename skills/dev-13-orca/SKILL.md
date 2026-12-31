@@ -4,7 +4,7 @@ description: Use when you want several coding agents (Claude Code, Codex and oth
 ---
 # Dev-13 — Orca
 
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [stablyai/orca](https://github.com/stablyai/orca) Orca app (MIT)
 
 > This skill is a guide, not a copy. It explains when to use an external tool, how to install it and how to get good results. It contains none of the original's text.

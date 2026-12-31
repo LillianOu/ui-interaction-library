@@ -1,10 +1,10 @@
 ---
 name: ui-27-stagger
-description: Use when a group of cards, list items, menu entries or grid tiles appears at once and should enter one after another instead of all together. Stagger (錯峰) recipe with step timing, caps, keyboard and reduced-motion handling.
+description: Use when a group of cards, list items, menu entries or grid tiles appears at once and should enter one after another instead of all together. Stagger recipe with step timing, caps, keyboard and reduced-motion handling.
 ---
-# UI-27 — 錯峰 / Stagger
+# UI-27 — Stagger
 
-**Category:** 動效基礎 / Motion Foundations
+**Category:** Motion Foundations
 
 ## Effect
 
@@ -44,9 +44,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Stagger the grid entrance: cards appear one after another 60ms apart instead of all at once, each fading in and rising 12px; cap it so the whole sequence takes under half a second. | 網格入場用錯峰（Stagger）：卡片間隔 60 毫秒依次出現，每張淡入並上移 12px，不要同時出現；總時長控制在半秒內。 |
+| English prompt line |
+| --- |
+| Stagger the grid entrance: cards appear one after another 60ms apart instead of all at once, each fading in and rising 12px; cap it so the whole sequence takes under half a second. |
 
 ## Copy-ready English prompt
 

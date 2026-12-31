@@ -3,7 +3,7 @@ name: design-04-awesome-design-md
 description: Use when a build needs a complete, consistent visual system fast and a known product's look is a good starting point — drop one brand-inspired DESIGN.md into the project so every generated screen follows the same colours, type, components and rules. Awesome DESIGN.md routes to VoltAgent's awesome-design-md collection (84 DESIGN.md files), TypeUI's design-md-chrome extension (make a design file from any live website) and Google's DESIGN.md linter.
 ---
 # Design-04 — Awesome DESIGN.md
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) (MIT) · browsable previews at [getdesign.md](https://getdesign.md) · [bergside/design-md-chrome](https://github.com/bergside/design-md-chrome) (MIT, Chrome extension) · [Google Stitch DESIGN.md format](https://stitch.withgoogle.com/docs/design-md/specification/) and its `@google/design.md` linter
 
 > This skill is a guide, not a copy. It explains when to call an external resource, how to install it and how to get good results. It contains none of the original files' text; install the originals to use them.

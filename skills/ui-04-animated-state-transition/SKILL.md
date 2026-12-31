@@ -1,10 +1,10 @@
 ---
 name: ui-04-animated-state-transition
-description: Use when animating a button, toggle or status between idle, loading, success and error. Animated State Transition (動態狀態切換) UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
+description: Use when animating a button, toggle or status between idle, loading, success and error. Animated State Transition UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
 ---
-# UI-04 — 動態狀態切換 / Animated State Transition
+# UI-04 — Animated State Transition
 
-**Category:** 回饋與載入 / Feedback & Loading
+**Category:** Feedback & Loading
 
 ## Effect
 

@@ -1,10 +1,10 @@
 ---
 name: ui-07-drag-to-expand-and-collapse
-description: Use when building a bottom sheet, drawer or panel that is dragged open and closed. Drag to Expand & Collapse (拖曳展開與收合) UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
+description: Use when building a bottom sheet, drawer or panel that is dragged open and closed. Drag to Expand & Collapse UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
 ---
-# UI-07 — 拖曳展開與收合 / Drag to Expand & Collapse
+# UI-07 — Drag to Expand & Collapse
 
-**Category:** 導覽與視圖 / Navigation & Views
+**Category:** Navigation & Views
 
 ## Effect
 

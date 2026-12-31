@@ -4,7 +4,7 @@ description: Use when choosing or protecting a brand handle and you need to know
 ---
 # Content-02 — Sherlock
 
-**Category:** 工具庫 / Tool Library · 內容與社群 / Content & Social
+**Category:** Tool Library · Content & Social
 **Powered by:** [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) Sherlock (MIT)
 
 > This skill is a guide, not a copy. It explains when to use an external tool, how to install it and how to get good results. It contains none of the original's text.

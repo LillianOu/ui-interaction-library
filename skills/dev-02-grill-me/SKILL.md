@@ -3,7 +3,7 @@ name: dev-02-grill-me
 description: Use when an idea, brief or plan is still fuzzy and you want to be questioned hard before anything gets built. Grill Me routes to Matt Pocock's grill-me (questions only) and grill-with-docs (questions plus a glossary and decision records).
 ---
 # Dev-02 — Grill Me + Grill with Docs
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [mattpocock/skills](https://github.com/mattpocock/skills) `grill-me` · `grill-with-docs` (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skills' text; install the originals to use them.

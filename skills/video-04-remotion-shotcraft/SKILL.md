@@ -5,7 +5,7 @@ description: "Use when Lillian asks for video-shotcraft or a cinematic product p
 
 # Video-04 — Remotion Shotcraft (video-shotcraft)
 
-**Category:** 工具庫 / Tool Library · 影片與媒體 / Video & Media
+**Category:** Tool Library · Video & Media
 
 video-shotcraft turns a website/app into a cinematic product video with Remotion: real page screenshots, 2.5D camera moves, beat-synced cuts, SFX, 100+ shot recipe cards and the Ink Press template.
 Source: https://github.com/Vincentwei1021/video-shotcraft (Apache-2.0). Tested 2026-10-21, commit 43bd349, Remotion 4.0.484.

@@ -4,7 +4,7 @@ description: Use when you want to run Claude Code, Codex or another coding agent
 ---
 # Dev-12 — T3 Code
 
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [pingdotgg/t3code](https://github.com/pingdotgg/t3code) T3 Code app (MIT)
 
 > This skill is a guide, not a copy. It explains when to use an external tool, how to install it and how to get good results. It contains none of the original's text.

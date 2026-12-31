@@ -4,7 +4,7 @@ description: Use when you need a free Photoshop-style image editor on a Mac (lay
 ---
 # Design-19 — Compositor
 
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [robbietilton/Compositor](https://github.com/robbietilton/Compositor) (MIT: free to use, change and share, including commercially, as long as the licence notice is kept)
 **Website:** https://robbietilton.com/compositor
 

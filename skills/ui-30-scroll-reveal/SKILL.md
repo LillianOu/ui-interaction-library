@@ -1,10 +1,10 @@
 ---
 name: ui-30-scroll-reveal
-description: Use when lists, articles, feature blocks or cards should fade and rise into place as they scroll into view, once. Scroll Reveal (滾動出現) recipe with thresholds, progressive enhancement and reduced-motion handling.
+description: Use when lists, articles, feature blocks or cards should fade and rise into place as they scroll into view, once. Scroll Reveal recipe with thresholds, progressive enhancement and reduced-motion handling.
 ---
-# UI-30 — 滾動出現 / Scroll Reveal
+# UI-30 — Scroll Reveal
 
-**Category:** 滾動動效 / Scroll
+**Category:** Scroll
 
 ## Effect
 
@@ -44,9 +44,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Add Scroll Reveal to the article list: each card fades in and rises 20px as it enters the viewport, once only. | 文章列表加滾動出現（Scroll Reveal）：每張卡片進入視窗時淡入並上移 20px，只播一次。 |
+| English prompt line |
+| --- |
+| Add Scroll Reveal to the article list: each card fades in and rises 20px as it enters the viewport, once only. |
 
 ## Copy-ready English prompt
 

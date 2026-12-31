@@ -1,10 +1,10 @@
 ---
 name: ui-21-bubble-picker
-description: Use when an onboarding, preference or filter screen lets people pick several interests from a playful cluster of different-sized circles that grow and push their neighbours aside when chosen. Bubble Picker (圓泡堆疊選擇) multi-select recipe with keyboard, screen-reader and reduced-motion support.
+description: Use when an onboarding, preference or filter screen lets people pick several interests from a playful cluster of different-sized circles that grow and push their neighbours aside when chosen. Bubble Picker multi-select recipe with keyboard, screen-reader and reduced-motion support.
 ---
-# UI-21 — 圓泡堆疊選擇 / Bubble Picker
+# UI-21 — Bubble Picker
 
-**Category:** 輸入與控制 / Inputs & Controls
+**Category:** Inputs & Controls
 
 ## Effect
 

@@ -1,10 +1,10 @@
 ---
 name: ui-15-knockout-title
-description: Use when a hero or cover needs a huge headline that a photo shows through, and scrolling should zoom the type until the photo fills the screen. Knockout Title (鏤空大標題) scroll-linked recipe with reduced-motion and readability fallbacks.
+description: Use when a hero or cover needs a huge headline that a photo shows through, and scrolling should zoom the type until the photo fills the screen. Knockout Title scroll-linked recipe with reduced-motion and readability fallbacks.
 ---
-# UI-15 — 鏤空大標題 / Knockout Title
+# UI-15 — Knockout Title
 
-**Category:** 文字動效 / Text & Type
+**Category:** Text & Type
 
 ## Effect
 

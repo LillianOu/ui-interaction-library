@@ -2,9 +2,9 @@
 name: ui-13-hover-door-bloom
 description: Use when building hover-triggered door bloom interaction for an interactive website. Motion effect recipe for React + TypeScript with reduced-motion and touch fallbacks.
 ---
-# UI-13 — 滑過開門綻放 / Hover-triggered Door Bloom Interaction
+# UI-13 — Hover-triggered Door Bloom Interaction
 
-**Category:** 游標與懸停 / Cursor & Hover
+**Category:** Cursor & Hover
 
 ## When to use
 Use when the user requests hovering or focusing on an interactive door or panel. This skill is an implementation recipe, not an existing code component.

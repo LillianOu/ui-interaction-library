@@ -1,10 +1,10 @@
 ---
 name: ui-05-floating-label
-description: Use when building form fields whose label floats above the value. Floating Label (浮動標籤) UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
+description: Use when building form fields whose label floats above the value. Floating Label UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
 ---
-# UI-05 — 浮動標籤 / Floating Label
+# UI-05 — Floating Label
 
-**Category:** 輸入與控制 / Inputs & Controls
+**Category:** Inputs & Controls
 
 ## Effect
 

@@ -1,10 +1,10 @@
 ---
 name: ui-39-marquee
-description: Use when a strip of customer logos, testimonials or tags should scroll endlessly across the page, with rows in opposite directions, edge fades and a pause. Marquee (跑馬燈) recipe with seamless looping, pause controls, screen readers and reduced-motion handling.
+description: Use when a strip of customer logos, testimonials or tags should scroll endlessly across the page, with rows in opposite directions, edge fades and a pause. Marquee recipe with seamless looping, pause controls, screen readers and reduced-motion handling.
 ---
-# UI-39 — 跑馬燈 / Marquee
+# UI-39 — Marquee
 
-**Category:** 氛圍與吸睛 / Ambient & Attention
+**Category:** Ambient & Attention
 
 ## Effect
 
@@ -45,9 +45,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Add a Marquee of customer logos and quotes: two rows scrolling endlessly in opposite directions, fading at the edges, pausing on hover, with a pause button. | 加一條跑馬燈（Marquee）：客戶標誌和評價兩排反向無限循環滾動，兩端漸隱，懸停暫停，並提供暫停按鈕。 |
+| English prompt line |
+| --- |
+| Add a Marquee of customer logos and quotes: two rows scrolling endlessly in opposite directions, fading at the edges, pausing on hover, with a pause button. |
 
 ## Copy-ready English prompt
 

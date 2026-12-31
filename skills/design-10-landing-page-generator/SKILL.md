@@ -3,7 +3,7 @@ name: design-10-landing-page-generator
 description: Use when a landing page needs to sell, not just look good — a conversion-ordered structure, real copy written from a proven framework, SEO metadata and ready React/Next.js + Tailwind sections. Landing Page Generator routes to alirezarezvani's landing-page-generator skill.
 ---
 # Design-10 — Landing Page Generator
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) `landing-page-generator` (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

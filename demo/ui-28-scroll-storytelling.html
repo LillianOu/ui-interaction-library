@@ -6,7 +6,7 @@
 <title>UI-28 · Scroll Storytelling</title>
 <link rel="stylesheet" href="assets/demo.css">
 <style>
-/* 48 · Scroll Storytelling (滾動敘事). Interaction CSS for this demo only. */
+/* 48 · Scroll Storytelling. Interaction CSS for this demo only. */
 
 @property --beam{syntax:'<angle>';initial-value:0deg;inherits:false}
 :root{--night:#0E1122;--night-2:#161A33;--night-line:rgba(255,255,255,.1);--night-ink:#EEF0FF;--night-muted:#9AA0C8;--glow:#8C74FF;--glow-2:#3DCFEA;
@@ -23,7 +23,6 @@
 .tile header{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;align-items:center;padding:16px 18px 12px}
 .tile .no{grid-row:span 2;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--violet);color:var(--on-fill);font-family:var(--f-display);font-weight:800;font-size:24px}
 .tile h2{font-size:18px;line-height:1.15}
-.tile h2 span{color:var(--muted);font-weight:600;font-size:15px;margin-left:6px}
 .tile .use{font-size:13.5px;color:var(--muted);line-height:1.35}
 .stage{position:relative;height:270px;margin:0 12px;border-radius:16px;overflow:hidden;background:linear-gradient(150deg,var(--cyan-soft),var(--violet-soft))}
 .stage.night{background:radial-gradient(120% 90% at 50% 0%,#1D2150,var(--night) 70%);color:var(--night-ink)}
@@ -83,7 +82,6 @@
 
 @media (max-width:420px){
   .stage{height:290px}
-  .tile h2 span{display:block;margin-left:0}
   .plan{padding:10px 7px}.plan .p{font-size:24px}
   .spot{padding:12px 8px}.spot span{font-size:11px}
   .scr{font-size:28px}
@@ -99,9 +97,8 @@
 
 <main>
   <section class="d-intro wrap">
-    <p class="d-num">UI-28 · Motion · Scroll 滾動動效</p>
+    <p class="d-num">UI-28 · Motion · Scroll</p>
     <h1>Scroll Storytelling</h1>
-    <p class="zh">滾動敘事</p>
     <p class="lede">Explain a product one feature at a time. Part of the 16 motion essentials; see them all together on the <a href="motion-essentials.html">Motion Essentials showcase</a>.</p>
     <div class="d-try"><span>Scroll inside</span><span>Touch</span><span>Keyboard: focus, then arrows</span><span>Trigger: Scroll</span></div>
     <div class="toolbar"><button class="btn btn-ghost" type="button" id="motionBtn" aria-pressed="false">Preview reduced motion</button></div>
@@ -109,7 +106,7 @@
   <section class="d-stage wrap" aria-label="Demo">
     <div class="single">
       <article class="tile" id="e48" aria-labelledby="h48">
-        <header><span class="no" aria-hidden="true">48</span><h2 id="h48">Scroll Storytelling<span>滾動敘事</span></h2><p class="use">Explain a product one feature at a time.</p></header>
+        <header><span class="no" aria-hidden="true">48</span><h2 id="h48">Scroll Storytelling</h2><p class="use">Explain a product one feature at a time.</p></header>
         <div class="stage">
           <div class="story" id="story" tabindex="0" aria-label="Scroll Storytelling demo, scroll to step through features">
             <div class="story-in">

@@ -3,7 +3,7 @@ name: design-05-ui-ux-pro-max-uizze
 description: Use when a design needs evidence rather than opinion: a matching palette, font pairing or style for a product type, or real shipped screens to ground a layout. UI UX Pro Max + UIZZE routes to nextlevelbuilder's ui-ux-pro-max (local style database) and UIZZE's anti-ui-slop (real-screen references and a finish gate).
 ---
 # Design-05 — UI UX Pro Max + UIZZE
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) `ui-ux-pro-max` (MIT) · [uizze/uizze](https://github.com/uizze/uizze) `anti-ui-slop` (MIT repo; skill marked Apache-2.0)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skills' text; install the originals to use them.

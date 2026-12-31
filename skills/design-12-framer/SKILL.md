@@ -5,7 +5,7 @@ description: Best practices, terminology, and workflow guidance for designing an
 
 # Design-12 — Framer
 
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 
 Guidance for planning, structuring, and building professional sites in Framer — a no-code visual web builder that outputs real, responsive, production-grade websites. This skill treats Framer as a design + product tool, not just a drag-and-drop toy: the goal is portfolio-quality, maintainable output.
 

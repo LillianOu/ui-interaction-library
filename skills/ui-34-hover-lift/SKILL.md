@@ -1,10 +1,10 @@
 ---
 name: ui-34-hover-lift
-description: Use when product cards, tiles or clickable list items should rise slightly with a deeper shadow on hover or focus, and settle when pressed. Hover Lift (懸停上浮) recipe with timing, touch, keyboard and reduced-motion handling.
+description: Use when product cards, tiles or clickable list items should rise slightly with a deeper shadow on hover or focus, and settle when pressed. Hover Lift recipe with timing, touch, keyboard and reduced-motion handling.
 ---
-# UI-34 — 懸停上浮 / Hover Lift
+# UI-34 — Hover Lift
 
-**Category:** 游標與懸停 / Cursor & Hover
+**Category:** Cursor & Hover
 
 ## Effect
 
@@ -45,9 +45,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Add Hover Lift to the product cards: on hover or focus the card rises 6px and its shadow deepens in 180ms; pressing settles it back. | 商品卡片加懸停上浮（Hover Lift）：滑鼠移上或聚焦時上浮 6px、陰影加深，180 毫秒；按下時回落。 |
+| English prompt line |
+| --- |
+| Add Hover Lift to the product cards: on hover or focus the card rises 6px and its shadow deepens in 180ms; pressing settles it back. |
 
 ## Copy-ready English prompt
 

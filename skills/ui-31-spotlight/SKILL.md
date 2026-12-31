@@ -1,10 +1,10 @@
 ---
 name: ui-31-spotlight
-description: Use when a grid of feature or pricing cards on a dark or tinted page should feel alive, with a soft glow following the cursor inside each card and lighting its border. Spotlight (聚光) recipe with pointer tracking, keyboard focus, touch and reduced-motion handling.
+description: Use when a grid of feature or pricing cards on a dark or tinted page should feel alive, with a soft glow following the cursor inside each card and lighting its border. Spotlight recipe with pointer tracking, keyboard focus, touch and reduced-motion handling.
 ---
-# UI-31 — 聚光 / Spotlight
+# UI-31 — Spotlight
 
-**Category:** 游標與懸停 / Cursor & Hover
+**Category:** Cursor & Hover
 
 ## Effect
 
@@ -44,9 +44,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Add a Spotlight to the feature cards: a soft radial glow follows the cursor inside each card and lights the nearest border; on keyboard focus the glow sits in the centre. | 功能卡片加聚光效果（Spotlight）：滑鼠在卡片上移動時，柔和光暈跟隨游標並照亮附近邊框；鍵盤聚焦時光暈置中。 |
+| English prompt line |
+| --- |
+| Add a Spotlight to the feature cards: a soft radial glow follows the cursor inside each card and lights the nearest border; on keyboard focus the glow sits in the centre. |
 
 ## Copy-ready English prompt
 

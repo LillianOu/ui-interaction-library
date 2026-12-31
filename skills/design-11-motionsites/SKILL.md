@@ -3,7 +3,7 @@ name: design-11-motionsites
 description: Use when a landing page or hero must look cinematic and award-level — full-bleed video, 3D cut-outs, liquid glass, scroll stories — and Claude should screenshot and fix its own work before handing it over. MotionSites routes to MotionSites' motionsites-web-builder skill.
 ---
 # Design-11 — MotionSites Web Builder
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [Motionsites-AI/claude-skill](https://github.com/Motionsites-AI/claude-skill) `motionsites-web-builder` (MIT for instructions and scripts; examples and media © MotionSites)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

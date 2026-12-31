@@ -129,7 +129,6 @@
   <section class="d-intro wrap">
     <p class="d-num">UI-23 · Layout · Navigation &amp; Views</p>
     <h1>Dashboard Nav Patterns</h1>
-    <p class="zh">後台菜單六式</p>
     <p class="lede">One dashboard, six ways to navigate it. Pick a pattern, then move between pages: watch where the menu sits and how the current page is marked.</p>
     <div class="d-try"><span>Mouse</span><span>Touch: long-press icons in 05</span><span>Keyboard: Tab, Enter, Esc</span></div>
   </section>
@@ -165,19 +164,19 @@
     {id:'team',label:'Team',icon:'users',g:2},{id:'settings',label:'Settings',icon:'gear',g:2}
   ];
   const PAT = [
-    ['01','Transparent Nav','透明頂欄','BAR BG 0% · DIVIDER 0 · ACTIVE GLASS PILL'],
-    ['02','Right Rail','右側豎軌','SIDE RIGHT · RAIL 64PX · ACTIVE DARK TILE · NEW ON TOP'],
-    ['03','Expanding Tab','當前項展開文字','ICONS ONLY · ACTIVE SHOWS LABEL · EASE SPRING'],
-    ['04','Title as Nav','圖標菜單配大標題','RAIL 72PX · PAGE TITLE 40PX · SCOPE PICKER'],
-    ['05','Icon Rail + Tooltip','圖標軌加懸停提示','RAIL 72PX · TOOLTIP ON HOVER/FOCUS · 3 GROUPS'],
-    ['06','Quick Actions','快捷操作','4 ACTIONS · 1 PRIMARY · RUNS ON THE SAME PAGE']
+    ['01','Transparent Nav','BAR BG 0% · DIVIDER 0 · ACTIVE GLASS PILL'],
+    ['02','Right Rail','SIDE RIGHT · RAIL 64PX · ACTIVE DARK TILE · NEW ON TOP'],
+    ['03','Expanding Tab','ICONS ONLY · ACTIVE SHOWS LABEL · EASE SPRING'],
+    ['04','Title as Nav','RAIL 72PX · PAGE TITLE 40PX · SCOPE PICKER'],
+    ['05','Icon Rail + Tooltip','RAIL 72PX · TOOLTIP ON HOVER/FOCUS · 3 GROUPS'],
+    ['06','Quick Actions','4 ACTIONS · 1 PRIMARY · RUNS ON THE SAME PAGE']
   ];
   let v = '01', cur = 'overview';
   const dash = document.getElementById('dash'), pick = document.getElementById('pick'), spec = document.getElementById('spec');
 
-  const btns = PAT.map(([n, en, zh]) => {
+  const btns = PAT.map(([n, en]) => {
     const b = document.createElement('button'); b.type = 'button';
-    b.innerHTML = `<b>${n}</b>${en}<span class="sr-only">, ${zh}</span>`;
+    b.innerHTML = `<b>${n}</b>${en}`;
     b.addEventListener('click', () => { v = n; render(); });
     pick.appendChild(b); return b;
   });
@@ -205,7 +204,7 @@
 
   function render(){
     btns.forEach((b, i) => b.setAttribute('aria-pressed', String(PAT[i][0] === v)));
-    const p = PAT.find(x => x[0] === v); spec.textContent = `${p[0]} ${p[1]} / ${p[2]} — ${p[3]}`;
+    const p = PAT.find(x => x[0] === v); spec.textContent = `${p[0]} ${p[1]} — ${p[2]}`;
     dash.dataset.v = v;
     let h = '';
     if (v === '01') h = navWrap(`<span class="logo">clime</span>${list('text')}`, 'tbar') + content();

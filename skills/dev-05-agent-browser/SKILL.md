@@ -3,7 +3,7 @@ name: dev-05-agent-browser
 description: Use when a coding agent needs to drive a real browser from the terminal: open pages, click, fill forms, take screenshots or pull data, for example to test your own web app. agent-browser routes to Vercel's agent-browser CLI.
 ---
 # Dev-05 — agent-browser
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) `agent-browser` (Apache-2.0)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

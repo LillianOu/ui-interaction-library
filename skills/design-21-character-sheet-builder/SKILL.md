@@ -5,9 +5,9 @@ metadata:
   version: "1.0"
 ---
 
-# Design-21 — 角色設定表 / Character Sheet Builder
+# Design-21 — Character Sheet Builder
 
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 
 ## Role
 

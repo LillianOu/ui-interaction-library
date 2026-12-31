@@ -4,7 +4,7 @@ description: Use when an AI should build, preview or render any video in Remotio
 ---
 # Video-07 — Remotion Skills (official)
 
-**Category:** 工具庫 / Tool Library · 影片與媒體 / Video & Media
+**Category:** Tool Library · Video & Media
 **Powered by:** [remotion-dev/skills](https://github.com/remotion-dev/skills) (official, by Remotion)
 **Licence:** the skills repo has no licence file. Remotion itself uses the [Remotion License](https://www.remotion.dev/docs/license): free for individuals and very small companies, a paid company licence above that. Added at Lilian's request on 2026-11-21 as a link-only guide; nothing from the skills is copied here.
 **Docs:** https://www.remotion.dev/docs/ai/skills

@@ -1,10 +1,10 @@
 ---
 name: ui-17-expanding-grid
-description: Use when a dashboard or bento grid of cards should let one card grow to full width in place while the others reflow beneath it, instead of opening a new page. Expanding Grid (點一格撐成通欄) recipe with keyboard, focus and reduced-motion handling.
+description: Use when a dashboard or bento grid of cards should let one card grow to full width in place while the others reflow beneath it, instead of opening a new page. Expanding Grid recipe with keyboard, focus and reduced-motion handling.
 ---
-# UI-17 — 點一格撐成通欄 / Expanding Grid
+# UI-17 — Expanding Grid
 
-**Category:** 網格與面板 / Grids & Panels
+**Category:** Grids & Panels
 
 ## Effect
 

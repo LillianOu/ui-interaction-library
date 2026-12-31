@@ -3,7 +3,7 @@ name: design-08-gsap-skills
 description: Use when a page needs scroll-driven animation, pinned sections or a choreographed sequence of moves built in code with GSAP, and the agent should write it correctly the first time. GSAP Skills routes to GreenSock's official gsap-skills (core, timeline, ScrollTrigger, plugins, utils, React, frameworks, performance).
 ---
 # Design-08 — GSAP Skills
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [greensock/gsap-skills](https://github.com/greensock/gsap-skills) (MIT; the GSAP library itself ships under GreenSock's own no-charge licence)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skills' text; install the originals to use them.

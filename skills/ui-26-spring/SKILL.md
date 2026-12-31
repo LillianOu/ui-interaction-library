@@ -1,10 +1,10 @@
 ---
 name: ui-26-spring
-description: Use when a like, toggle, slider, drag release or playful element should feel physical, with a slight overshoot that settles, instead of a plain ease-out. Spring (彈性) motion recipe with physics values, CSS linear() easing, touch, keyboard and reduced-motion handling.
+description: Use when a like, toggle, slider, drag release or playful element should feel physical, with a slight overshoot that settles, instead of a plain ease-out. Spring motion recipe with physics values, CSS linear() easing, touch, keyboard and reduced-motion handling.
 ---
-# UI-26 — 彈性 / Spring
+# UI-26 — Spring
 
-**Category:** 動效基礎 / Motion Foundations
+**Category:** Motion Foundations
 
 ## Effect
 
@@ -44,9 +44,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Use Spring motion for the like button and the slider handle: a small overshoot that settles, instead of a plain ease-out. Stiffness about 170, damping about 14. | 點讚按鈕和滑桿用彈性動效（Spring）：輕微超出再回彈定位，不要普通的減速。剛度約 170，阻尼約 14。 |
+| English prompt line |
+| --- |
+| Use Spring motion for the like button and the slider handle: a small overshoot that settles, instead of a plain ease-out. Stiffness about 170, damping about 14. |
 
 ## Copy-ready English prompt
 

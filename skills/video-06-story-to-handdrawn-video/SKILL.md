@@ -4,7 +4,7 @@ description: Use when a Chinese story, or a set of ordered illustration pages, s
 ---
 # Video-06 — story-to-handdrawn-video
 
-**Category:** 工具庫 / Tool Library · 影片與媒體 / Video & Media
+**Category:** Tool Library · Video & Media
 **Powered by:** [gnipbao/story-to-handdrawn-video](https://github.com/gnipbao/story-to-handdrawn-video) `story-to-handdrawn-video` (MIT: free to use, change and share, including commercially, as long as the licence notice is kept)
 **Style library:** https://story-handdrawn-style-library.vercel.app
 
@@ -50,11 +50,11 @@ Requirements: Node.js 20+, Python 3.10+, FFmpeg (with ffprobe), npm and Chrome. 
 
 ## How to ask
 
-Prompts work best in Chinese, for example:
+Prompts work best in Chinese, so ask your AI tool to translate these first:
 
-- 「使用 story-to-handdrawn-video，把下面的故事做成手繪動畫，先給我預覽版：……」
-- 「用 HS-128 四季旅行水彩風格，標題叫〈紙上的夏天〉，先出預覽。」
-- 「按順序把這些圖片做成翻書動畫。」
+- "Use story-to-handdrawn-video to turn the story below into a hand-drawn animation. Show me a preview version first: …"
+- "Use the HS-128 four-seasons travel watercolour style, title it *Summer on Paper*, and make a preview first."
+- "Turn these images, in order, into a page-turning animation."
 
 ## Watch-outs
 

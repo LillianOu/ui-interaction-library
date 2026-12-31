@@ -2,11 +2,28 @@
 
 All notable updates to this library are recorded here.
 
+## [0.34.0] - 2026-12-31
+
+### Added
+
+- Design-22 Emil Kowalski's design skills: guide to emilkowalski/skills (MIT, commit 3ee2f06). Animation and interface decisions: build, choreograph, review and trim motion, gestures, mobile feel, stress-testing and layout shift.
+- Design-23 Impeccable: guide to pbakaus/impeccable (Apache-2.0, commit 98b3a9d). Builds and restyles interfaces without the generic AI look, then critiques, audits and polishes them; includes a rule-based checker.
+- Video-10 OpenMontage: guide to calesthio/OpenMontage (AGPL-3.0, commit cdf36a0). Agent-run video production from research and script to final render, with free and paid tool options, approval steps and budget settings.
+
+### Changed
+
+- The library is now English only. Chinese names, category labels, prompt columns and demo captions are removed; text that existed only in Chinese is translated. Skill IDs, folder names and links are unchanged.
+- Design-13 Quality Pack points to Design-22 and Design-23 for the full tools behind its steps 3 and 4.
+
+### Fixed
+
+- `demo/design-toolkit.html`: the tool picker and cards load again; the picker still used the old skill numbers.
+
 ## [0.33.0] - 2026-12-29
 
 ### Added
 
-- Design-21 Character Sheet Builder (角色設定表): turns a reference image or written description into a consistent character reference sheet, with a hero, five-view turnaround, 12 expressions, 12 poses, proportions, design details, palette and profile. Landscape sheet, individual sheets, Instagram carousel or animation reference.
+- Design-21 Character Sheet Builder: turns a reference image or written description into a consistent character reference sheet, with a hero, five-view turnaround, 12 expressions, 12 poses, proportions, design details, palette and profile. Landscape sheet, individual sheets, Instagram carousel or animation reference.
 
 ## [0.32.0] - 2026-12-29
 
@@ -30,8 +47,8 @@ All notable updates to this library are recorded here.
 
 ### Added
 
-- UI-43 Liquid Glass (液態玻璃), Navigation & Views: the selected menu item sits on a translucent glass capsule that stretches like a water drop as it moves to the new item, then springs back. Vertical sidebar and horizontal tab bar, keyboard arrows, reduced-motion fallback. Demo: `demo/ui-43-liquid-glass.html`.
-- UI-44 Glass Dock (玻璃停靠欄), Navigation & Views: icon-only frosted dock centred at the bottom; the icon under the pointer grows, its neighbours grow a little with it, and its name shows above. Mouse, touch drag, keyboard, reduced-motion fallback. Demo: `demo/ui-44-glass-dock.html`.
+- UI-43 Liquid Glass, Navigation & Views: the selected menu item sits on a translucent glass capsule that stretches like a water drop as it moves to the new item, then springs back. Vertical sidebar and horizontal tab bar, keyboard arrows, reduced-motion fallback. Demo: `demo/ui-43-liquid-glass.html`.
+- UI-44 Glass Dock, Navigation & Views: icon-only frosted dock centred at the bottom; the icon under the pointer grows, its neighbours grow a little with it, and its name shows above. Mouse, touch drag, keyboard, reduced-motion fallback. Demo: `demo/ui-44-glass-dock.html`.
 
 ## [0.28.0] - 2026-11-22
 
@@ -57,7 +74,7 @@ All notable updates to this library are recorded here.
 
 ### Added
 
-- Dev-08 BettaFish (微舆): guide to 666ghj/BettaFish (GPL-2.0, commit b67928f). A self-hosted multi-agent app that researches public opinion across news and social media (including Chinese platforms) and writes an HTML report. Needs Docker, a database and model API keys; notes on crawler terms, cost and licence.
+- Dev-08 BettaFish: guide to 666ghj/BettaFish (GPL-2.0, commit b67928f). A self-hosted multi-agent app that researches public opinion across news and social media (including Chinese platforms) and writes an HTML report. Needs Docker, a database and model API keys; notes on crawler terms, cost and licence.
 
 ## [0.25.0] - 2026-11-21
 
@@ -89,7 +106,7 @@ All notable updates to this library are recorded here.
 
 ### Added
 
-- New Tool Library category: Music / 音樂.
+- New Tool Library category: Music.
 - Music-01 Suno Lyric Weaver: rhymed, hook-first Suno lyrics with section tags, built for Mandarin.
 - Music-02 Suno Style Prompt: Suno Style prompt with genre blend, groove, instruments, vocal, mood, exclusions and A/B variants.
 
@@ -109,14 +126,14 @@ All notable updates to this library are recorded here.
 
 ### Added
 
-- New Tool Library category Content & Social (內容與社群), IDs Content-NN, for tools that plan and write social posts.
+- New Tool Library category Content & Social, IDs Content-NN, for tools that plan and write social posts.
 - Content-01 instagram-agent-skill: guide to GoldenSharkStudio/instagram-agent-skill (MIT, commit 6a28b3b), fourteen ig-* skills covering Reel hooks and scripts, captions, carousels, stories, comments, replies, DMs, profile, weekly plan, repurposing and audits. English and Brazilian Portuguese only.
 
 ## [0.18.0] - 2026-11-04
 
 ### Added
 
-- UI-42 Neumorphic Controls (新擬態元件六式), Inputs & Controls: six soft-UI controls on one surface — light switch, thermostat dial, media player, file upload, booking picker and quantity stepper — each with press-sink-and-spring-back feedback, contrast rules, keyboard support and reduced-motion handling. Skill recipe with bilingual prompt terms, plus demo page `demo/ui-42-neumorphic-controls.html`.
+- UI-42 Neumorphic Controls, Inputs & Controls: six soft-UI controls on one surface — light switch, thermostat dial, media player, file upload, booking picker and quantity stepper — each with press-sink-and-spring-back feedback, contrast rules, keyboard support and reduced-motion handling. Skill recipe with bilingual prompt terms, plus demo page `demo/ui-42-neumorphic-controls.html`.
 
 ## [0.17.1] - 2026-11-02
 
@@ -128,7 +145,7 @@ All notable updates to this library are recorded here.
 
 ### Added
 
-- UI-41 ASCII Sharks (ASCII 鯊魚海洋), Ambient & Attention: a living ASCII ocean of fish schools and hunting sharks behind a hero, built on stackedlol/ascii-sharks (MIT, commit a0074c1). Skill recipe plus demo page `demo/ui-41-ascii-sharks.html`; the engine is bundled unchanged with its MIT notice in `demo/assets/vendor/ascii-sharks.min.js`.
+- UI-41 ASCII Sharks, Ambient & Attention: a living ASCII ocean of fish schools and hunting sharks behind a hero, built on stackedlol/ascii-sharks (MIT, commit a0074c1). Skill recipe plus demo page `demo/ui-41-ascii-sharks.html`; the engine is bundled unchanged with its MIT notice in `demo/assets/vendor/ascii-sharks.min.js`.
 
 ## [0.16.1] - 2026-11-01
 
@@ -148,7 +165,7 @@ The whole collection is now the **Skill Library**, and every category numbers it
 
 ### Added
 
-- `## Credit` sections on every skill that came from someone else: the layout interactions UI-15 to UI-22 (叨叨AI是我), the sixteen motion effects UI-25 to UI-40 (大锤和AI), and Design-12, Video-01, Video-04 and Video-05 (tools they build on). Video-04 notes Remotion's company-licence rule.
+- `## Credit` sections on every skill that came from someone else: the layout interactions UI-15 to UI-22, the sixteen motion effects UI-25 to UI-40, and Design-12, Video-01, Video-04 and Video-05 (tools they build on). Video-04 notes Remotion's company-licence rule.
 
 ## [0.15.0] - 2026-11-01
 
@@ -174,11 +191,11 @@ The library is now sorted onto four shelves with eleven categories, and every sk
 ### Changed
 
 - New catalogue structure in the README, CONTRIBUTING, the skill template and the demo gallery (filters by shelf):
-  - 版面 / Layout: 導覽與視圖 Navigation & Views (01, 07, 27, 30, 43) · 網格與面板 Grids & Panels (06, 24, 25, 26, 29)
-  - 元件 / Components: 輸入與控制 Inputs & Controls (02, 03, 05, 28) · 回饋與載入 Feedback & Loading (04, 08, 60)
-  - 動效 / Motion: 動效基礎 Motion Foundations (45–47) · 滾動動效 Scroll (10, 12, 48–50) · 游標與懸停 Cursor & Hover (09, 13, 14, 51–54) · 文字動效 Text & Type (22, 23, 55–57) · 氛圍與吸睛 Ambient & Attention (11, 58, 59)
-  - 工具組 / Toolkits: 設計工具組 Design Toolkit · 開發與工作流工具組 Dev & Workflow Toolkit (unchanged)
-- Every existing skill's `**Category:**` line updated to its new category. The old categories 動態視覺效果 Motion Effects and 排版互動 Layout Relationships are retired; their skills moved into the categories above.
+  - Layout: Navigation & Views (01, 07, 27, 30, 43) · Grids & Panels (06, 24, 25, 26, 29)
+  - Components: Inputs & Controls (02, 03, 05, 28) · Feedback & Loading (04, 08, 60)
+  - Motion: Motion Foundations (45–47) · Scroll (10, 12, 48–50) · Cursor & Hover (09, 13, 14, 51–54) · Text & Type (22, 23, 55–57) · Ambient & Attention (11, 58, 59)
+  - Toolkits: Design Toolkit · Dev & Workflow Toolkit (unchanged)
+- Every existing skill's `**Category:**` line updated to its new category. The old categories Motion Effects and Layout Relationships are retired; their skills moved into the categories above.
 - The single 45 16 Essential Motion Effects skill is split into sixteen skills, one per effect, each with its own demo page: 45 Easing & Timing (the base timing rules every motion skill uses), 46 Spring, 47 Stagger, 48 Scroll Storytelling, 49 Parallax, 50 Scroll Reveal, 51 Spotlight, 52 Tilt, 53 Magnetic, 54 Hover Lift, 55 Scramble Text, 56 Typewriter, 57 Count Up, 58 Border Beam, 59 Marquee, 60 Shimmer.
 - `demo/45-motion-essentials.html` becomes `demo/motion-essentials.html`, a showcase of 45–60 grouped by category; each single demo page links to the rest of its category. Demo chain: 43 → 45 … 60 → 30.
 - Next number is 61.
@@ -187,25 +204,25 @@ The library is now sorted onto four shelves with eleven categories, and every sk
 
 ### Added
 
-- 45 16 Essential Motion Effects (常用動效十六式): a named vocabulary of the sixteen motion effects found on most product pages (Border Beam, Spotlight, Tilt, Scroll Storytelling, Scramble Text, Parallax, Magnetic, Typewriter, Marquee, Shimmer, Count Up, Scroll Reveal, Spring, Stagger, Hover Lift, Easing), each with its job, key spec, technique, reduced-motion fallback and prompt line in English and Chinese, plus a timing and easing cheat sheet. Concept inspired by 大锤和AI's Douyin video on 16 common animation effects; all text and demos written for this library. Demo at `demo/45-motion-essentials.html`: all sixteen live on one page with a reduced-motion preview switch, linked between 43 and 30.
+- 45 16 Essential Motion Effects: a named vocabulary of the sixteen motion effects found on most product pages (Border Beam, Spotlight, Tilt, Scroll Storytelling, Scramble Text, Parallax, Magnetic, Typewriter, Marquee, Shimmer, Count Up, Scroll Reveal, Spring, Stagger, Hover Lift, Easing), each with its job, key spec, technique, reduced-motion fallback and prompt line in English and Chinese, plus a timing and easing cheat sheet. Concept inspired by a Douyin video on 16 common animation effects; all text and demos written for this library. Demo at `demo/45-motion-essentials.html`: all sixteen live on one page with a reduced-motion preview switch, linked between 43 and 30.
 
 ## [0.12.0] - 2026-10-31
 
 ### Added
 
-- 44 Studio Otter (水獺片場師): guide to OpenFilm's openfilm skill (MIT), the open-source AI video agent where a coding agent writes a film as web pages and Studio, a local editor, lets you change it by hand. Routes to its built-in film styles and its look/render/get commands, notes the overlap with 41 Reel Raccoon, Flip Fox and Director Crane, and the OpenFilm trademark terms. Written in our own words; nothing copied.
+- 44 Studio Otter: guide to OpenFilm's openfilm skill (MIT), the open-source AI video agent where a coding agent writes a film as web pages and Studio, a local editor, lets you change it by hand. Routes to its built-in film styles and its look/render/get commands, notes the overlap with 41 Reel Raccoon, Flip Fox and Director Crane, and the OpenFilm trademark terms. Written in our own words; nothing copied.
 
 ## [0.11.0] - 2026-10-31
 
 ### Added
 
-- 43 Card-to-Hero Carousel (卡片展開輪播): a full-bleed hero with a queue of portrait cards; tapping a card grows it from its exact spot into the new background, the copy swaps with a stagger and the queue slides along with FLIP. Next grows, previous crossfades when its card is off screen, rapid taps stack, swipe and arrow keys work, live-region announcements, crossfade under reduced motion. Dependency-free reference demo at `demo/ui-24-card-to-hero-carousel.html` with original generated scenes, linked between 14 and 30.
+- 43 Card-to-Hero Carousel: a full-bleed hero with a queue of portrait cards; tapping a card grows it from its exact spot into the new background, the copy swaps with a stagger and the queue slides along with FLIP. Next grows, previous crossfades when its card is off screen, rapid taps stack, swipe and arrow keys work, live-region announcements, crossfade under reduced motion. Dependency-free reference demo at `demo/ui-24-card-to-hero-carousel.html` with original generated scenes, linked between 14 and 30.
 
 ## [0.10.1] - 2026-10-31
 
 ### Added
 
-- 14 Cursor-driven Animated Hero (游標驅動的動態主視覺): layered parallax hero with a spotlight that reveals a second layer; touch drift and drag, keyboard focus moves the spotlight, static under reduced motion. Fills the number that had been reserved, so 01–42 now run without gaps. Demo at `demo/ui-14-cursor-driven-hero.html`, linked between 13 and 30.
+- 14 Cursor-driven Animated Hero: layered parallax hero with a spotlight that reveals a second layer; touch drift and drag, keyboard focus moves the spotlight, static under reduced motion. Fills the number that had been reserved, so 01–42 now run without gaps. Demo at `demo/ui-14-cursor-driven-hero.html`, linked between 13 and 30.
 
 ## [0.10.0] - 2026-10-31
 
@@ -213,20 +230,20 @@ Reviewed the skills.sh install top 10 (dated 2026-10-29) against their real repo
 
 ### Added
 
-- New category 開發與工作流工具組 / Dev & Workflow Toolkit.
-- 36 Truffle Pig (松露豬尋寶師): guide to Vercel's find-skills (MIT).
-- 37 Grill Badger (獾式追問師): guide to Matt Pocock's grill-me and grill-with-docs (MIT), merged because both run the same interview.
-- 38 Weaver Bird (織巢鳥架構師): guide to Matt Pocock's improve-codebase-architecture (MIT).
-- 39 Test Tortoise (烏龜測試師): guide to Matt Pocock's tdd (MIT).
-- 40 Ferret Fetcher (雪貂操作員): guide to Vercel's agent-browser (Apache-2.0).
-- 41 Reel Raccoon (浣熊剪片師): guide to HeyGen's hyperframes, hyperframes-cli and media-use (Apache-2.0), merged as one tool family; notes the overlap with Flip Fox (HyperFrames).
-- 42 Meerkat Lookout (狐獴瞭望員): guide to doany.ai's reddit-automation (MIT).
+- New category Dev & Workflow Toolkit.
+- 36 Truffle Pig: guide to Vercel's find-skills (MIT).
+- 37 Grill Badger: guide to Matt Pocock's grill-me and grill-with-docs (MIT), merged because both run the same interview.
+- 38 Weaver Bird: guide to Matt Pocock's improve-codebase-architecture (MIT).
+- 39 Test Tortoise: guide to Matt Pocock's tdd (MIT).
+- 40 Ferret Fetcher: guide to Vercel's agent-browser (Apache-2.0).
+- 41 Reel Raccoon: guide to HeyGen's hyperframes, hyperframes-cli and media-use (Apache-2.0), merged as one tool family; notes the overlap with Flip Fox (HyperFrames).
+- 42 Meerkat Lookout: guide to doany.ai's reddit-automation (MIT).
 
 ## [0.9.0] - 2026-10-31
 
 ### Added
 
-- 35 Glow Firefly (螢火蟲大片師): guide to MotionSites' motionsites-web-builder (instructions and scripts MIT; examples and media © MotionSites) for cinematic heroes and landing pages with a screenshot-and-fix loop. Links to the original only; none of its examples or media are copied.
+- 35 Glow Firefly: guide to MotionSites' motionsites-web-builder (instructions and scripts MIT; examples and media © MotionSites) for cinematic heroes and landing pages with a screenshot-and-fix loop. Links to the original only; none of its examples or media are copied.
 
 ### Fixed
 
@@ -234,13 +251,13 @@ Reviewed the skills.sh install top 10 (dated 2026-10-29) against their real repo
 
 ## [0.8.0] - 2026-10-29
 
-Reviewed the ten skills in 庫米工具's "UI 設計 10 大 skill 榜" post against their real repos. All guides are written in our own words; none of the original text is copied.
+Reviewed the ten skills in a "top 10 UI design skills" post against their real repos. All guides are written in our own words; none of the original text is copied.
 
 ### Added
 
-- 32 Swift Swallow (燕子動效師): guide to GreenSock's official gsap-skills (MIT) for scroll animation and timelines.
-- 33 Canvas Pelican (鵜鶘畫板師): guide to stevembarclay's PencilPlaybook (MIT) for designing on a Pencil.dev canvas.
-- 34 Buzz Bee (蜜蜂轉化師): guide to alirezarezvani's landing-page-generator (MIT) for conversion copy and structure.
+- 32 Swift Swallow: guide to GreenSock's official gsap-skills (MIT) for scroll animation and timelines.
+- 33 Canvas Pelican: guide to stevembarclay's PencilPlaybook (MIT) for designing on a Pencil.dev canvas.
+- 34 Buzz Bee: guide to alirezarezvani's landing-page-generator (MIT) for conversion copy and structure.
 - `demo/design-toolkit.html`: a visual field guide to all ten skills, with a drawing of what each produces, the crew member that carries it and its install line.
 
 ### Changed
@@ -258,13 +275,13 @@ Reviewed the ten skills in 庫米工具's "UI 設計 10 大 skill 榜" post agai
 
 ### Added
 
-- 31 Costume Chameleon (變色龍換裝師), in Design Toolkit: a guide to VoltAgent's awesome-design-md (MIT), a collection of 84 brand-inspired DESIGN.md design-system files. Routes by the feeling you want to a costume, installs it as one file in the project root, lints it with Google's `@google/design.md`, and covers making it your own (fonts, colours, trademarks). Written in our own words; none of the original files are copied.
+- 31 Costume Chameleon, in Design Toolkit: a guide to VoltAgent's awesome-design-md (MIT), a collection of 84 brand-inspired DESIGN.md design-system files. Routes by the feeling you want to a costume, installs it as one file in the project root, lints it with Google's `@google/design.md`, and covers making it your own (fonts, colours, trademarks). Written in our own words; none of the original files are copied.
 
 ## [0.6.0] - 2026-10-22
 
 ### Added
 
-- 30 Dashboard Nav Patterns (後台菜單六式), in Layout & Navigation: six named dashboard menu patterns — Transparent Nav, Right Rail, Expanding Tab, Title as Nav, Icon Rail + Tooltip and Quick Actions — each with a key spec, interaction contract, and English and Chinese prompt terms. Inspired by a short video on premium dashboard menus (我叫-西瓜同学), written in our own words.
+- 30 Dashboard Nav Patterns, in Layout & Navigation: six named dashboard menu patterns — Transparent Nav, Right Rail, Expanding Tab, Title as Nav, Icon Rail + Tooltip and Quick Actions — each with a key spec, interaction contract, and English and Chinese prompt terms. Inspired by a short video on premium dashboard menus, written in our own words.
 - `demo/ui-23-dashboard-nav-patterns.html`: one mini dashboard that switches between all six patterns, with a moving active pill, keyboard and long-press tooltips, in-place quick actions, a bottom-bar layout under 560px and a reduced-motion fallback.
 
 ## [0.5.0] - 2026-10-22
@@ -290,7 +307,7 @@ Reviewed the ten skills in 庫米工具's "UI 設計 10 大 skill 榜" post agai
 
 ### Added
 
-- New category 排版互動 / Layout Relationships: eight interactions where layout pieces respond to each other, inspired by a short video on premium layout interactions for vibe coding (叨叨AI是我). Written in our own words with full interaction contracts.
+- New category Layout Relationships: eight interactions where layout pieces respond to each other, inspired by a short video on premium layout interactions for vibe coding. Written in our own words with full interaction contracts.
   - 22 Knockout Title: photo shows through giant type; scroll zooms it to full bleed and back.
   - 23 Inline Image Title: a text-height image inside a headline expands in place.
   - 24 Expanding Grid: one card spans the row while the rest reflow below.
@@ -314,7 +331,7 @@ Reviewed the ten skills in 庫米工具's "UI 設計 10 大 skill 榜" post agai
 
 ### Added
 
-- New category 設計工具組 / Design Toolkit: seven character guides that route to 15 open-source design skills, numbered in workflow order.
+- New category Design Toolkit: seven character guides that route to 15 open-source design skills, numbered in workflow order.
   - 15 Sketch Squirrel (Wireframer): agilek/wireframer-skill.
   - 16 Blueprint Beaver (draw.io): Agents365-ai/drawio-skill.
   - 17 Pearl Peacock (Taste Pack): anthropics frontend-design; Leonxlnx design-taste-frontend, high-end-visual-design, minimalist-ui.
@@ -346,7 +363,7 @@ Reviewed the ten skills in 庫米工具's "UI 設計 10 大 skill 榜" post agai
 
 ### Planned
 
-- 14 — Cursor-driven animated hero / 游標驅動的動態主視覺 (previously reserved as 09; not yet documented).
+- 14 — Cursor-driven animated hero (previously reserved as 09; not yet documented).
 
 ## [0.1.0] - 2026-09-29
 

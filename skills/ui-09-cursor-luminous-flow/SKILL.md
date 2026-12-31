@@ -2,9 +2,9 @@
 name: ui-09-cursor-luminous-flow
 description: Use when building cursor-driven luminous flow for an interactive website. Motion effect recipe for React + TypeScript with reduced-motion and touch fallbacks.
 ---
-# UI-09 — 游標流光 / Cursor-driven Luminous Flow
+# UI-09 — Cursor-driven Luminous Flow
 
-**Category:** 游標與懸停 / Cursor & Hover
+**Category:** Cursor & Hover
 
 ## When to use
 Use when the user requests pointer movement over an atmospheric scene. This skill is an implementation recipe, not an existing code component.
