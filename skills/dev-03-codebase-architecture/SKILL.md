@@ -3,7 +3,7 @@ name: dev-03-codebase-architecture
 description: Use when an existing codebase has grown messy and you want concrete refactoring suggestions, shown as a visual report you can choose from. Codebase Architecture routes to Matt Pocock's improve-codebase-architecture.
 ---
 # Dev-03 — Codebase Architecture
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [mattpocock/skills](https://github.com/mattpocock/skills) `improve-codebase-architecture` (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

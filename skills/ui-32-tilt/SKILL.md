@@ -1,10 +1,10 @@
 ---
 name: ui-32-tilt
-description: Use when one physical-looking object (a membership card, product shot, ticket, badge) should tilt in 3D toward the cursor with a moving glare. Tilt (3D 傾斜) recipe with perspective, glare, touch drag, keyboard and reduced-motion handling.
+description: Use when one physical-looking object (a membership card, product shot, ticket, badge) should tilt in 3D toward the cursor with a moving glare. Tilt recipe with perspective, glare, touch drag, keyboard and reduced-motion handling.
 ---
-# UI-32 — 3D 傾斜 / Tilt
+# UI-32 — Tilt
 
-**Category:** 游標與懸停 / Cursor & Hover
+**Category:** Cursor & Hover
 
 ## Effect
 
@@ -45,9 +45,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Make the membership card Tilt in 3D toward the cursor, max 10 degrees, with a moving glare; it springs back flat when the cursor leaves. | 會員卡做 3D 傾斜（Tilt）：跟著游標方向傾斜，最多 10 度，帶反光；游標離開時彈回平放。 |
+| English prompt line |
+| --- |
+| Make the membership card Tilt in 3D toward the cursor, max 10 degrees, with a moving glare; it springs back flat when the cursor leaves. |
 
 ## Copy-ready English prompt
 

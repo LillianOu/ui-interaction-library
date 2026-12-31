@@ -1,10 +1,10 @@
 ---
 name: ui-37-count-up
-description: Use when stats, KPIs, dashboard figures or social-proof numbers should count up from zero to their value as they come into view. Count Up (數字滾動) recipe with easing, number formatting, screen readers and reduced-motion handling.
+description: Use when stats, KPIs, dashboard figures or social-proof numbers should count up from zero to their value as they come into view. Count Up recipe with easing, number formatting, screen readers and reduced-motion handling.
 ---
-# UI-37 — 數字滾動 / Count Up
+# UI-37 — Count Up
 
-**Category:** 文字動效 / Text & Type
+**Category:** Text & Type
 
 ## Effect
 
@@ -45,9 +45,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Make the stats Count Up from zero to their values over 1.4 seconds with ease-out when they scroll into view, using tabular numbers. | 數據做數字滾動（Count Up）：進入畫面時從零滾到目標值，1.4 秒，減速收尾，數字等寬。 |
+| English prompt line |
+| --- |
+| Make the stats Count Up from zero to their values over 1.4 seconds with ease-out when they scroll into view, using tabular numbers. |
 
 ## Copy-ready English prompt
 

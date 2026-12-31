@@ -1,10 +1,10 @@
 ---
 name: ui-41-ascii-sharks
-description: Use when a hero or section should have a living ASCII ocean behind it, with fish schools and sharks that hunt, scatter from the cursor and splash on tap. ASCII Sharks (ASCII 鯊魚海洋) recipe built on the MIT ascii-sharks engine, with readability, reduced-motion and cleanup rules.
+description: Use when a hero or section should have a living ASCII ocean behind it, with fish schools and sharks that hunt, scatter from the cursor and splash on tap. ASCII Sharks recipe built on the MIT ascii-sharks engine, with readability, reduced-motion and cleanup rules.
 ---
-# UI-41 — ASCII 鯊魚海洋 / ASCII Sharks
+# UI-41 — ASCII Sharks
 
-**Category:** 氛圍與吸睛 / Ambient & Attention
+**Category:** Ambient & Attention
 
 ## Effect
 
@@ -67,9 +67,9 @@ Shark kinds: `classic`, `hammerhead`, `greathammer`, `zebra`, `tiger`, `mako`, `
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Put an ASCII Sharks ocean behind the hero: monospace fish schools and sharks that hunt, flee the cursor and splash on tap, with a pause button. | 在主視覺後面放一片 ASCII 鯊魚海洋（ASCII Sharks）：用等寬字元畫的魚群和鯊魚會捕獵、躲開游標、點擊濺起水花，並提供暫停按鈕。 |
+| English prompt line |
+| --- |
+| Put an ASCII Sharks ocean behind the hero: monospace fish schools and sharks that hunt, flee the cursor and splash on tap, with a pause button. |
 
 ## Copy-ready English prompt
 

@@ -1,10 +1,10 @@
 ---
 name: ui-24-card-to-hero-carousel
-description: Use when a full-bleed hero should cycle through places, products or projects shown as a row of cards, where tapping a card grows it into the new hero background. Card-to-Hero Carousel (卡片展開輪播) recipe covering pointer, touch, keyboard, accessibility and reduced motion.
+description: Use when a full-bleed hero should cycle through places, products or projects shown as a row of cards, where tapping a card grows it into the new hero background. Card-to-Hero Carousel recipe covering pointer, touch, keyboard, accessibility and reduced motion.
 ---
-# UI-24 — 卡片展開輪播 / Card-to-Hero Carousel
+# UI-24 — Card-to-Hero Carousel
 
-**Category:** 導覽與視圖 / Navigation & Views
+**Category:** Navigation & Views
 
 ## Effect
 

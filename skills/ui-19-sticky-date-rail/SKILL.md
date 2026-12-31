@@ -1,10 +1,10 @@
 ---
 name: ui-19-sticky-date-rail
-description: Use when a schedule, itinerary, timeline or feed grouped by day should keep an oversized date pinned in a narrow left rail, with the next day's date pushing the old one out as you scroll. Sticky Date Rail (左欄日期吸頂) recipe with accessibility and reduced-motion handling.
+description: Use when a schedule, itinerary, timeline or feed grouped by day should keep an oversized date pinned in a narrow left rail, with the next day's date pushing the old one out as you scroll. Sticky Date Rail recipe with accessibility and reduced-motion handling.
 ---
-# UI-19 — 左欄日期吸頂 / Sticky Date Rail
+# UI-19 — Sticky Date Rail
 
-**Category:** 網格與面板 / Grids & Panels
+**Category:** Grids & Panels
 
 ## Effect
 

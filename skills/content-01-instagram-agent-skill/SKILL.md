@@ -4,7 +4,7 @@ description: Use when planning, writing or checking Instagram content (Reels scr
 ---
 # Content-01 — instagram-agent-skill
 
-**Category:** 工具庫 / Tool Library · 內容與社群 / Content & Social
+**Category:** Tool Library · Content & Social
 **Powered by:** [GoldenSharkStudio/instagram-agent-skill](https://github.com/GoldenSharkStudio/instagram-agent-skill) (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

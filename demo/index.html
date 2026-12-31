@@ -26,7 +26,6 @@
 .card .n{font-family:var(--f-display);font-weight:900;font-size:56px;line-height:.85;font-variant-numeric:tabular-nums;color:var(--ink)}
 .card .names{display:grid;gap:2px;align-content:start;position:relative;z-index:1}
 .card .en{font-weight:700;font-size:19px;line-height:1.2}
-.card .zh{color:var(--muted);font-size:15px}
 .card .meta{display:flex;justify-content:space-between;align-items:center;gap:8px;position:relative;z-index:1}
 .card .trig{font-family:var(--f-mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .card .go{font-weight:600;font-size:14px;color:var(--violet)}
@@ -50,81 +49,81 @@
     <div class="filters" role="group" aria-label="Filter by shelf" id="filters"></div>
   </section>
   <div id="list"></div>
-  <p class="note">The Tool Library (Design, Dev &amp; Workflow, Video &amp; Media) and the Learning Library hold guides to other people's open-source tools, so they have no demo of their own. See the design tools in the <a href="design-toolkit.html">Design Tools field guide</a>. Read them all on <a href="https://github.com/LillianOu/ui-interaction-library#2-tool-library--工具庫" target="_blank" rel="noopener">GitHub</a>.</p>
+  <p class="note">The Tool Library (Design, Dev &amp; Workflow, Video &amp; Media) and the Learning Library hold guides to other people's open-source tools, so they have no demo of their own. See the design tools in the <a href="design-toolkit.html">Design Tools field guide</a>. Read them all on <a href="https://github.com/LillianOu/ui-interaction-library#2-tool-library" target="_blank" rel="noopener">GitHub</a>.</p>
 </main>
 
 <footer class="d-foot"><div class="wrap"><span>Skill Library · AARVO</span><a href="https://github.com/LillianOu/ui-interaction-library" target="_blank" rel="noopener">Skills on GitHub</a></div></footer>
 
 <script>
 const S = [
-  ["Navigation & Views","導覽與視圖","Moving between views and pages: expanding cards, sheets, tabs, menus, carousels","Layout",[
-    ["UI-01", "", "Shared Element Expansion", "共享元素展開", "Tap", "ui-01-shared-element-expansion.html"],
-    ["UI-07", "", "Drag to Expand & Collapse", "拖曳展開與收合", "Drag", "ui-07-drag-to-expand-and-collapse.html"],
-    ["27", "", "Folder Tabs", "檔案夾標籤頁", "Tap", "returns-bench.html#teams"],
-    ["UI-23", "", "Dashboard Nav Patterns (Transparent Nav · Right Rail · Expanding Tab · Title as Nav · Icon Rail · Quick Actions)", "後台菜單六式", "Tap", "ui-23-dashboard-nav-patterns.html"],
-    ["UI-24", "", "Card-to-Hero Carousel", "卡片展開輪播", "Click", "ui-24-card-to-hero-carousel.html"],
-    ["UI-43", "", "Liquid Glass", "液態玻璃", "Tap / keyboard", "ui-43-liquid-glass.html"],
-    ["UI-44", "", "Glass Dock", "玻璃停靠欄", "Hover / drag", "ui-44-glass-dock.html"]]],
-  ["Grids & Panels","網格與面板","Arranging and rearranging content: reorderable lists, reflowing grids, columns, rails, resizable splits","Layout",[
-    ["UI-06", "", "Drag to Reorder", "拖曳排序", "Drag", "ui-06-drag-to-reorder.html"],
-    ["24", "", "Expanding Grid", "點一格撐成通欄", "Tap", "returns-bench.html#features"],
-    ["25", "", "Offset Columns", "兩列錯速滾動", "Scroll", "returns-bench.html#screens"],
-    ["26", "", "Sticky Date Rail", "左欄日期吸頂", "Scroll", "returns-bench.html#how"],
-    ["29", "", "Split View", "拖動分屏比例", "Drag", "returns-bench.html#split"]]],
-  ["Inputs & Controls","輸入與控制","Entering or choosing a value: fields, pickers, sliders, steppers, swipes","Components",[
-    ["UI-02", "", "Elastic Value Adjustment", "彈性數值調節", "Drag", "ui-02-elastic-value-adjustment.html"],
-    ["UI-03", "", "Swipe Selection", "滑動選擇", "Swipe", "ui-03-swipe-selection.html"],
-    ["UI-05", "", "Floating Label", "浮動標籤", "Type", "ui-05-floating-label.html"],
-    ["28", "", "Bubble Picker", "圓泡堆疊選擇", "Tap", "returns-bench.html#demo"],
-    ["UI-42", "", "Neumorphic Controls (Light Switch · Thermostat Dial · Media Player · File Upload · Booking · Quantity Stepper)", "新擬態元件六式", "Press / drag", "ui-42-neumorphic-controls.html"]]],
-  ["Feedback & Loading","回饋與載入","Confirming actions and showing loading, success, error or progress","Components",[
-    ["UI-04", "", "Animated State Transition", "動態狀態切換", "Tap", "ui-04-animated-state-transition.html"],
-    ["UI-08", "", "Fly-to-Target Feedback", "飛向目標的回饋", "Tap", "ui-08-fly-to-target-feedback.html"],
-    ["UI-40", "", "Shimmer", "流光", "Loading", "ui-40-shimmer.html"]]],
-  ["Motion Foundations","動效基礎","The rules behind all motion: easing, duration, spring physics, stagger","Motion",[
-    ["UI-25", "", "Easing & Timing", "緩動與時長", "Every animation", "ui-25-easing-and-timing.html"],
-    ["UI-26", "", "Spring", "彈性", "Any state change", "ui-26-spring.html"],
-    ["UI-27", "", "Stagger", "錯峰", "Group entrance", "ui-27-stagger.html"]]],
-  ["Scroll","滾動動效","Effects driven by scrolling: pinned stories, parallax, reveals, scroll-scrubbed transitions","Motion",[
-    ["UI-10", "", "Scroll-driven Helix Flow", "滾動螺旋流動", "Scroll", "ui-10-scroll-helix-flow.html"],
-    ["UI-12", "", "Scroll-driven Vortex Transit", "滾動漩渦轉場", "Scroll", "ui-12-scroll-vortex-transit.html"],
-    ["UI-28", "", "Scroll Storytelling", "滾動敘事", "Scroll", "ui-28-scroll-storytelling.html"],
-    ["UI-29", "", "Parallax", "視差滾動", "Scroll", "ui-29-parallax.html"],
-    ["UI-30", "", "Scroll Reveal", "滾動出現", "In view", "ui-30-scroll-reveal.html"]]],
-  ["Cursor & Hover","游標與懸停","Effects that follow or react to the pointer: glows, tilts, magnetic pulls, lifts, cursor-driven heroes","Motion",[
-    ["UI-09", "", "Cursor-driven Luminous Flow", "游標流光", "Cursor", "ui-09-cursor-luminous-flow.html"],
-    ["UI-13", "", "Hover-triggered Door Bloom", "滑過開門綻放", "Hover", "ui-13-hover-door-bloom.html"],
-    ["UI-14", "", "Cursor-driven Animated Hero", "游標驅動的動態主視覺", "Cursor", "ui-14-cursor-driven-hero.html"],
-    ["UI-31", "", "Spotlight", "聚光", "Pointer move", "ui-31-spotlight.html"],
-    ["UI-32", "", "Tilt", "3D 傾斜", "Pointer move", "ui-32-tilt.html"],
-    ["UI-33", "", "Magnetic", "磁吸", "Pointer near", "ui-33-magnetic.html"],
-    ["UI-34", "", "Hover Lift", "懸停上浮", "Hover", "ui-34-hover-lift.html"]]],
-  ["Text & Type","文字動效","Headlines and numbers that move: knockout and inline-image type, scramble, typewriter, count up","Motion",[
-    ["22", "", "Knockout Title", "鏤空大標題", "Scroll", "returns-bench.html"],
-    ["23", "", "Inline Image Title", "標題嵌小圖", "Tap", "returns-bench.html#inl"],
-    ["UI-35", "", "Scramble Text", "亂碼解碼", "In view", "ui-35-scramble-text.html"],
-    ["UI-36", "", "Typewriter", "打字機", "In view", "ui-36-typewriter.html"],
-    ["UI-37", "", "Count Up", "數字滾動", "In view", "ui-37-count-up.html"]]],
-  ["Ambient & Attention","氛圍與吸睛","Self-running motion that sets a mood or points at one thing: floating scenes, border beams, marquees","Motion",[
-    ["UI-11", "", "Immersive Float", "沉浸式漂浮", "Click", "ui-11-immersive-float.html"],
-    ["UI-38", "", "Border Beam", "邊緣流光", "Ambient loop", "ui-38-border-beam.html"],
-    ["UI-39", "", "Marquee", "跑馬燈", "Ambient loop", "ui-39-marquee.html"],
-    ["UI-41", "", "ASCII Sharks", "ASCII 鯊魚海洋", "Ambient loop", "ui-41-ascii-sharks.html"]]]
+  ["Navigation & Views","Moving between views and pages: expanding cards, sheets, tabs, menus, carousels","Layout",[
+    ["UI-01", "", "Shared Element Expansion", "Tap", "ui-01-shared-element-expansion.html"],
+    ["UI-07", "", "Drag to Expand & Collapse", "Drag", "ui-07-drag-to-expand-and-collapse.html"],
+    ["27", "", "Folder Tabs", "Tap", "returns-bench.html#teams"],
+    ["UI-23", "", "Dashboard Nav Patterns (Transparent Nav · Right Rail · Expanding Tab · Title as Nav · Icon Rail · Quick Actions)", "Tap", "ui-23-dashboard-nav-patterns.html"],
+    ["UI-24", "", "Card-to-Hero Carousel", "Click", "ui-24-card-to-hero-carousel.html"],
+    ["UI-43", "", "Liquid Glass", "Tap / keyboard", "ui-43-liquid-glass.html"],
+    ["UI-44", "", "Glass Dock", "Hover / drag", "ui-44-glass-dock.html"]]],
+  ["Grids & Panels","Arranging and rearranging content: reorderable lists, reflowing grids, columns, rails, resizable splits","Layout",[
+    ["UI-06", "", "Drag to Reorder", "Drag", "ui-06-drag-to-reorder.html"],
+    ["24", "", "Expanding Grid", "Tap", "returns-bench.html#features"],
+    ["25", "", "Offset Columns", "Scroll", "returns-bench.html#screens"],
+    ["26", "", "Sticky Date Rail", "Scroll", "returns-bench.html#how"],
+    ["29", "", "Split View", "Drag", "returns-bench.html#split"]]],
+  ["Inputs & Controls","Entering or choosing a value: fields, pickers, sliders, steppers, swipes","Components",[
+    ["UI-02", "", "Elastic Value Adjustment", "Drag", "ui-02-elastic-value-adjustment.html"],
+    ["UI-03", "", "Swipe Selection", "Swipe", "ui-03-swipe-selection.html"],
+    ["UI-05", "", "Floating Label", "Type", "ui-05-floating-label.html"],
+    ["28", "", "Bubble Picker", "Tap", "returns-bench.html#demo"],
+    ["UI-42", "", "Neumorphic Controls (Light Switch · Thermostat Dial · Media Player · File Upload · Booking · Quantity Stepper)", "Press / drag", "ui-42-neumorphic-controls.html"]]],
+  ["Feedback & Loading","Confirming actions and showing loading, success, error or progress","Components",[
+    ["UI-04", "", "Animated State Transition", "Tap", "ui-04-animated-state-transition.html"],
+    ["UI-08", "", "Fly-to-Target Feedback", "Tap", "ui-08-fly-to-target-feedback.html"],
+    ["UI-40", "", "Shimmer", "Loading", "ui-40-shimmer.html"]]],
+  ["Motion Foundations","The rules behind all motion: easing, duration, spring physics, stagger","Motion",[
+    ["UI-25", "", "Easing & Timing", "Every animation", "ui-25-easing-and-timing.html"],
+    ["UI-26", "", "Spring", "Any state change", "ui-26-spring.html"],
+    ["UI-27", "", "Stagger", "Group entrance", "ui-27-stagger.html"]]],
+  ["Scroll","Effects driven by scrolling: pinned stories, parallax, reveals, scroll-scrubbed transitions","Motion",[
+    ["UI-10", "", "Scroll-driven Helix Flow", "Scroll", "ui-10-scroll-helix-flow.html"],
+    ["UI-12", "", "Scroll-driven Vortex Transit", "Scroll", "ui-12-scroll-vortex-transit.html"],
+    ["UI-28", "", "Scroll Storytelling", "Scroll", "ui-28-scroll-storytelling.html"],
+    ["UI-29", "", "Parallax", "Scroll", "ui-29-parallax.html"],
+    ["UI-30", "", "Scroll Reveal", "In view", "ui-30-scroll-reveal.html"]]],
+  ["Cursor & Hover","Effects that follow or react to the pointer: glows, tilts, magnetic pulls, lifts, cursor-driven heroes","Motion",[
+    ["UI-09", "", "Cursor-driven Luminous Flow", "Cursor", "ui-09-cursor-luminous-flow.html"],
+    ["UI-13", "", "Hover-triggered Door Bloom", "Hover", "ui-13-hover-door-bloom.html"],
+    ["UI-14", "", "Cursor-driven Animated Hero", "Cursor", "ui-14-cursor-driven-hero.html"],
+    ["UI-31", "", "Spotlight", "Pointer move", "ui-31-spotlight.html"],
+    ["UI-32", "", "Tilt", "Pointer move", "ui-32-tilt.html"],
+    ["UI-33", "", "Magnetic", "Pointer near", "ui-33-magnetic.html"],
+    ["UI-34", "", "Hover Lift", "Hover", "ui-34-hover-lift.html"]]],
+  ["Text & Type","Headlines and numbers that move: knockout and inline-image type, scramble, typewriter, count up","Motion",[
+    ["22", "", "Knockout Title", "Scroll", "returns-bench.html"],
+    ["23", "", "Inline Image Title", "Tap", "returns-bench.html#inl"],
+    ["UI-35", "", "Scramble Text", "In view", "ui-35-scramble-text.html"],
+    ["UI-36", "", "Typewriter", "In view", "ui-36-typewriter.html"],
+    ["UI-37", "", "Count Up", "In view", "ui-37-count-up.html"]]],
+  ["Ambient & Attention","Self-running motion that sets a mood or points at one thing: floating scenes, border beams, marquees","Motion",[
+    ["UI-11", "", "Immersive Float", "Click", "ui-11-immersive-float.html"],
+    ["UI-38", "", "Border Beam", "Ambient loop", "ui-38-border-beam.html"],
+    ["UI-39", "", "Marquee", "Ambient loop", "ui-39-marquee.html"],
+    ["UI-41", "", "ASCII Sharks", "Ambient loop", "ui-41-ascii-sharks.html"]]]
 ];
 const list = document.getElementById('list'), filters = document.getElementById('filters');
 const esc = s => s.replace(/&/g,'&amp;');
-list.innerHTML = S.map(([en, zh, sub, shelf, items], i) => `
+list.innerHTML = S.map(([en, sub, shelf, items], i) => `
   <section class="cat" data-shelf="${shelf}" aria-labelledby="c${i}">
-    <h2 id="c${i}"><span class="shelf">${shelf}</span> ${zh} / ${esc(en)} <small>${sub}</small></h2>
-    <div class="cards">${items.map(([n, slug, name, zhn, trig, href]) => `
+    <h2 id="c${i}"><span class="shelf">${shelf}</span> ${esc(en)} <small>${sub}</small></h2>
+    <div class="cards">${items.map(([n, slug, name, trig, href]) => `
       <a class="card" href="${href || n + '-' + slug + '.html'}">
         <span class="n" aria-hidden="true">${n}</span>
-        <span class="names"><span class="en">${esc(name)}</span><span class="zh">${zhn}</span></span>
+        <span class="names"><span class="en">${esc(name)}</span></span>
         <span class="meta"><span class="trig">${trig}</span><span class="go" aria-hidden="true">Open →</span></span>
         <span class="sr-only">, skill ${n}, ${trig}</span>
       </a>`).join('')}</div>
   </section>`).join('');
-const shelves = ['All', ...new Set(S.map(s => s[3]))];
+const shelves = ['All', ...new Set(S.map(s => s[2]))];
 const btns = shelves.map((label, i) => {
   const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.setAttribute('aria-pressed', String(i === 0));
   b.addEventListener('click', () => {

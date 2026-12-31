@@ -3,7 +3,7 @@ name: design-14-unslop
 description: Use when a vibecoded screen (dashboard, app or landing page) looks AI-generated — purple gradients, glows, emoji labels, "New ✨" badges, uneven spacing — and should be redesigned into something with its own character while keeping its features and content. Routes to heydamir's unslop skill.
 ---
 # Design-14 — unslop
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [heydamir/unslop](https://github.com/heydamir/unslop) `unslop` by Damir Sokolovsky (CC BY 4.0: free to use, change and share, including commercially, as long as the author is credited and the repo is linked)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

@@ -4,7 +4,7 @@ description: Use when an AI agent needs to understand a large project folder (co
 ---
 # Dev-15 — graphify
 
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [safishamsi/graphify](https://github.com/safishamsi/graphify) graphify (Apache-2.0, with an MIT licence file too)
 
 > This skill is a guide, not a copy. It explains when to use an external tool, how to install it and how to get good results. It contains none of the original's text.

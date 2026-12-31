@@ -1,10 +1,10 @@
 ---
 name: ui-25-easing-and-timing
-description: Use when any animation in a page or app feels stiff, floaty, slow or random; sets the duration and easing curve for every move (enter, exit, move between, loop) so all other motion skills feel right. Easing & Timing (緩動與時長) rules with a cheat sheet and reduced-motion handling.
+description: Use when any animation in a page or app feels stiff, floaty, slow or random; sets the duration and easing curve for every move (enter, exit, move between, loop) so all other motion skills feel right. Easing & Timing rules with a cheat sheet and reduced-motion handling.
 ---
-# UI-25 — 緩動與時長 / Easing & Timing
+# UI-25 — Easing & Timing
 
-**Category:** 動效基礎 / Motion Foundations
+**Category:** Motion Foundations
 
 ## Effect
 
@@ -57,9 +57,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Apply proper Easing everywhere: ease-out for things entering, ease-in for things leaving (about 25% faster), ease-in-out for things moving between places, linear only for loops. Micro-interactions 100–200ms, panels 250–400ms, page transitions 400–700ms. Put the curves and durations in shared tokens. | 全站統一緩動（Easing）：進場用減速（ease-out），離場用加速（ease-in）並快約 25%，位移用先加速後減速（ease-in-out），只有循環動畫用勻速。小動作 0.1–0.2 秒，面板 0.25–0.4 秒，頁面轉場 0.4–0.7 秒。曲線和時長做成共用變數。 |
+| English prompt line |
+| --- |
+| Apply proper Easing everywhere: ease-out for things entering, ease-in for things leaving (about 25% faster), ease-in-out for things moving between places, linear only for loops. Micro-interactions 100–200ms, panels 250–400ms, page transitions 400–700ms. Put the curves and durations in shared tokens. |
 
 ## Copy-ready English prompt
 

@@ -3,7 +3,7 @@ name: design-09-pencilplaybook
 description: Use when designing on a Pencil.dev canvas with an AI agent and you want consistent tokens, tidy screen placement and opinionated perceptual UI defaults instead of ad-hoc values. PencilPlaybook routes to Steve Barclay's PencilPlaybook skill, which drives Pencil.dev through its MCP tools.
 ---
 # Design-09 — PencilPlaybook
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [stevembarclay/pencilplaybook](https://github.com/stevembarclay/pencilplaybook) (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

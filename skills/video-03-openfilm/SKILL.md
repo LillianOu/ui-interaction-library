@@ -3,7 +3,7 @@ name: video-03-openfilm
 description: Use when you want a coding agent to make a video you can then fix by hand in a real editor (launch films, explainers, lyric videos, demos, recaps), or to cut, check, render or export a film for Premiere, Final Cut or DaVinci. OpenFilm routes to the official openfilm skill and the film styles it carries.
 ---
 # Video-03 — OpenFilm
-**Category:** 工具庫 / Tool Library · 影片與媒體 / Video & Media
+**Category:** Tool Library · Video & Media
 **Powered by:** [openfilm/openfilm](https://github.com/openfilm/openfilm) `openfilm` (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

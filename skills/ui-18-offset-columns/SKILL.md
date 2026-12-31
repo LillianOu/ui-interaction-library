@@ -1,10 +1,10 @@
 ---
 name: ui-18-offset-columns
-description: Use when a two-column image gallery should scroll its columns at different speeds so they stay staggered, then land with their bottom edges aligned. Offset Columns (兩列錯速滾動) parallax recipe with reduced-motion and touch-safe handling.
+description: Use when a two-column image gallery should scroll its columns at different speeds so they stay staggered, then land with their bottom edges aligned. Offset Columns parallax recipe with reduced-motion and touch-safe handling.
 ---
-# UI-18 — 兩列錯速滾動 / Offset Columns
+# UI-18 — Offset Columns
 
-**Category:** 網格與面板 / Grids & Panels
+**Category:** Grids & Panels
 
 ## Effect
 

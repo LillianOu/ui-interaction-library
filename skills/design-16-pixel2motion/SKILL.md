@@ -4,7 +4,7 @@ description: Use when you have a logo as a PNG, JPG, WebP or screenshot and want
 ---
 # Design-16 — Pixel2Motion
 
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [nolangz/pixel2motion](https://github.com/nolangz/pixel2motion) `pixel2motion` (MIT: free to use, change and share, including commercially, as long as the licence notice is kept)
 **Live demo:** https://nolangz.github.io/pixel2motion/
 

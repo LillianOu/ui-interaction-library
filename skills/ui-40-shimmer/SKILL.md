@@ -1,10 +1,10 @@
 ---
 name: ui-40-shimmer
-description: Use when content is loading and should show a skeleton with a light band sweeping across it, or when a promo button needs an occasional sheen. Shimmer (流光) recipe with skeleton layout, aria-busy, timing and reduced-motion handling.
+description: Use when content is loading and should show a skeleton with a light band sweeping across it, or when a promo button needs an occasional sheen. Shimmer recipe with skeleton layout, aria-busy, timing and reduced-motion handling.
 ---
-# UI-40 — 流光 / Shimmer
+# UI-40 — Shimmer
 
-**Category:** 回饋與載入 / Feedback & Loading
+**Category:** Feedback & Loading
 
 ## Effect
 
@@ -45,9 +45,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Show a Shimmer skeleton while the card loads, and add an occasional Shimmer sheen across the promo button. | 卡片載入時顯示帶流光（Shimmer）的骨架屏，促銷按鈕偶爾掃過一道流光。 |
+| English prompt line |
+| --- |
+| Show a Shimmer skeleton while the card loads, and add an occasional Shimmer sheen across the promo button. |
 
 ## Copy-ready English prompt
 

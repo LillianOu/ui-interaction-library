@@ -5,7 +5,7 @@ description: Use when asked to turn an idea, story or reference image into an AI
 
 # Video-09 — AI Video Prompt Director
 
-**Category:** 工具庫 / Tool Library · 影片與媒體 / Video & Media
+**Category:** Tool Library · Video & Media
 
 Turn one sentence, a story description or a reference image into a complete, timed, copy-ready prompt for an AI video generator.
 

@@ -4,7 +4,7 @@ description: Use when <the situation in which this guide skill is the right choi
 ---
 # Category-NN — Tool Name
 
-**Category:** 設計 / Design (or another Skill Library or Learning Library category)
+**Category:** Design (or another Skill Library or Learning Library category)
 **Powered by:** [owner/repo](https://github.com/owner/repo) (licence)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

@@ -4,7 +4,7 @@ description: Use when a video or audio project needs a voiceover, a translated d
 ---
 # Video-08 — VoiceStudio
 
-**Category:** 工具庫 / Tool Library · 影片與媒體 / Video & Media
+**Category:** Tool Library · Video & Media
 **Powered by:** [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) VoiceStudio (AGPL-3.0)
 
 > This skill is a guide, not a copy. It explains when to use an external tool, how to install it and how to get good results. It contains none of the original's text.

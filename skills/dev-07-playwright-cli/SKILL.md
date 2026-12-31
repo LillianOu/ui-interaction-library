@@ -4,7 +4,7 @@ description: Use when a coding agent should test a website or app in a real brow
 ---
 # Dev-07 — Playwright CLI
 
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) `playwright-cli` (Apache-2.0)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

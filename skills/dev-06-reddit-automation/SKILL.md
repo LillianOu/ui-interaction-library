@@ -3,7 +3,7 @@ name: dev-06-reddit-automation
 description: Use when you want to find Reddit threads where people are genuinely asking for what you offer, and draft short, honest, disclosed replies you review and post yourself. Reddit Automation routes to doany.ai's reddit-automation skill.
 ---
 # Dev-06 — Reddit Automation
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [flowkit-labs/skills](https://github.com/flowkit-labs/skills) `reddit-automation` (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

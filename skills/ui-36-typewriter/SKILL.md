@@ -1,10 +1,10 @@
 ---
 name: ui-36-typewriter
-description: Use when an AI assistant, search box or hero tagline should type its text out character by character with a caret, optionally cycling through phrases. Typewriter (打字機) recipe with typing speed, pause control, screen readers and reduced-motion handling.
+description: Use when an AI assistant, search box or hero tagline should type its text out character by character with a caret, optionally cycling through phrases. Typewriter recipe with typing speed, pause control, screen readers and reduced-motion handling.
 ---
-# UI-36 — 打字機 / Typewriter
+# UI-36 — Typewriter
 
-**Category:** 文字動效 / Text & Type
+**Category:** Text & Type
 
 ## Effect
 
@@ -45,9 +45,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Add a Typewriter effect to the assistant headline: type each phrase character by character with a blinking caret, pause, delete, then type the next. | AI 助手標題加打字機效果（Typewriter）：文字一個字一個字打出來，帶閃爍游標，停頓後刪除再打下一句。 |
+| English prompt line |
+| --- |
+| Add a Typewriter effect to the assistant headline: type each phrase character by character with a blinking caret, pause, delete, then type the next. |
 
 ## Copy-ready English prompt
 

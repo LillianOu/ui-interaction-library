@@ -2,9 +2,9 @@
 name: ui-11-immersive-float
 description: Use when building immersive float for an interactive website. Motion effect recipe for React + TypeScript with reduced-motion and touch fallbacks.
 ---
-# UI-11 — 沉浸式漂浮 / Immersive Float
+# UI-11 — Immersive Float
 
-**Category:** 氛圍與吸睛 / Ambient & Attention
+**Category:** Ambient & Attention
 
 ## When to use
 Use when the user requests activating a floating immersive object. This skill is an implementation recipe, not an existing code component.

@@ -5,7 +5,7 @@ description: "Use when Lillian asks for a video, reel, animated card, motion gra
 
 # Video-01 — HyperFrames Video
 
-**Category:** 工具庫 / Tool Library · 影片與媒體 / Video & Media
+**Category:** Tool Library · Video & Media
 
 HyperFrames turns an HTML page with a paused GSAP timeline into a deterministic MP4.
 Source: https://github.com/heygen-com/hyperframes (Apache-2.0). Tested 2026-10-12 with CLI 0.8.149, commit 86521b9.

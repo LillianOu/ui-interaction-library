@@ -1,10 +1,10 @@
 ---
 name: ui-06-drag-to-reorder
-description: Use when letting users reorder items in a list or grid by dragging. Drag to Reorder (拖曳排序) UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
+description: Use when letting users reorder items in a list or grid by dragging. Drag to Reorder UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
 ---
-# UI-06 — 拖曳排序 / Drag to Reorder
+# UI-06 — Drag to Reorder
 
-**Category:** 網格與面板 / Grids & Panels
+**Category:** Grids & Panels
 
 ## Effect
 

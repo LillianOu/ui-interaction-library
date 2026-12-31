@@ -3,7 +3,7 @@ name: dev-04-tdd
 description: Use when you want an AI tool to build a feature or fix a bug test-first, so the code is checked by tests that survive later changes. TDD routes to Matt Pocock's tdd skill.
 ---
 # Dev-04 — TDD
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [mattpocock/skills](https://github.com/mattpocock/skills) `tdd` (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

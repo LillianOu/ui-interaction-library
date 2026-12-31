@@ -3,7 +3,7 @@ name: design-13-quality-pack
 description: Use when a UI is built and needs checking before it ships: standards and accessibility, a scored critique, polish fixes or motion feel. Quality Pack routes to Vercel's web-design-guidelines, educlopez's ui-craft, pbakaus's impeccable and Emil Kowalski's emil-design-eng.
 ---
 # Design-13 — Quality Pack
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) `web-design-guidelines` (MIT) · [educlopez/ui-craft](https://github.com/educlopez/ui-craft) `ui-craft` (MIT) · [pbakaus/impeccable](https://github.com/pbakaus/impeccable) `impeccable` (Apache-2.0) · [emilkowalski/skills](https://github.com/emilkowalski/skills) `emil-design-eng` (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skills' text; install the originals to use them.
@@ -49,6 +49,7 @@ Requirements: `web-design-guidelines` needs web access to fetch the guidelines. 
 
 ## Watch-outs
 
+- Steps 3 and 4 use one part of two larger tools. For everything they do, see Design-23 Impeccable and Design-22 Emil Kowalski's design skills.
 - `ui-craft` and `impeccable` both describe themselves as full design systems and overlap with Design-03 Taste Pack. Inside this toolkit, use them for checking and fixing, not for setting direction.
 - A score is a signal, not a verdict. Read the findings; a 90 with a broken keyboard flow is still broken.
 - Pair step 4 with the motion skills UI-09 to UI-13 in this library, which already carry reduced-motion rules.

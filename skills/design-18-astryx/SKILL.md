@@ -4,7 +4,7 @@ description: Use when building a React app, dashboard or product UI and you want
 ---
 # Design-18 — Astryx
 
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [facebook/astryx](https://github.com/facebook/astryx) Astryx (MIT)
 
 > This skill is a guide, not a copy. It explains when to use an external tool, how to install it and how to get good results. It contains none of the original's text.

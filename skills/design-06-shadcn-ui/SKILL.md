@@ -3,7 +3,7 @@ name: design-06-shadcn-ui
 description: Use when building a React or Next.js interface from ready-made, accessible components instead of hand-written markup, or applying a design system to shadcn/ui. shadcn/ui routes to shadcn/ui's official shadcn skill.
 ---
 # Design-06 — shadcn/ui
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [shadcn/ui](https://github.com/shadcn-ui/ui) `shadcn` (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

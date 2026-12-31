@@ -1,10 +1,10 @@
 ---
 name: ui-42-neumorphic-controls
-description: Use when a smart-home, wellness, audio, booking or shop interface should feel soft and tactile instead of flat; pick one of six neumorphic (soft UI, 新擬態) controls — light switch, thermostat dial, media player, file upload, booking picker, quantity stepper — each with a press-sink-and-spring-back interaction. Neumorphic Controls (新擬態元件六式) recipe with contrast, keyboard, touch and reduced-motion handling.
+description: Use when a smart-home, wellness, audio, booking or shop interface should feel soft and tactile instead of flat; pick one of six neumorphic (soft UI) controls — light switch, thermostat dial, media player, file upload, booking picker, quantity stepper — each with a press-sink-and-spring-back interaction. Neumorphic Controls recipe with contrast, keyboard, touch and reduced-motion handling.
 ---
-# UI-42 — 新擬態元件六式 / Neumorphic Controls
+# UI-42 — Neumorphic Controls
 
-**Category:** 輸入與控制 / Inputs & Controls
+**Category:** Inputs & Controls
 
 ## Effect
 
@@ -14,14 +14,14 @@ Every control looks moulded out of the same pale surface. Raised parts catch a s
 
 Use for a small number of hero controls on a calm, light screen: a smart-home panel, a thermostat, a meditation or audio player, a booking widget, a product quantity. Pick the variant that matches the job; a screen can use several variants together as long as they share one surface colour. Do not use soft UI for dense forms, data tables or anything that needs high-contrast affordances everywhere. This skill is an interaction recipe, not an existing code component.
 
-| No. | Term | 中文 | Interaction | Key spec |
-| --- | --- | --- | --- | --- |
-| 01 | Light Switch | 燈光開關 | Press: track sinks; release: knob slides and state flips | Inset pill track, raised round knob, knob tinted with the accent when on, status text "Ambient light · On/Off" |
-| 02 | Thermostat Dial | 溫控旋鈕 | Drag the dial (or the linked slider); arc, indicator dot and number move together | Raised round dial with fine tick marks, accent progress arc around it, large number in the centre, range e.g. 16–30° |
-| 03 | Media Player | 播放器 | Tap the raised play button to toggle; spectrum and progress run while playing, bars settle when paused | Raised circular play/pause button, row of accent spectrum bars above, inset progress track with time |
-| 04 | File Upload | 文件上傳 | Press: button sinks; file cards gather into one, progress fills, check appears, then the panel resets | Inset drop well, raised upload button inside, thin inset progress bar, percentage text |
-| 05 | Booking Picker | 預約組件 | Choose a day: it sinks and fills with the accent; time slots open below; choose a slot: the booking summary appears | Row of raised day tiles, selected tile inset or accent-filled, raised slot pills, selected slot inset |
-| 06 | Quantity Stepper | 數量調節 | Tap − / +: the button sinks and springs back; count and subtotal update together; buttons disable at the limits | Two raised round buttons around a large accent number, subtotal line underneath |
+| No. | Term | Interaction | Key spec |
+| --- | --- | --- | --- |
+| 01 | Light Switch | Press: track sinks; release: knob slides and state flips | Inset pill track, raised round knob, knob tinted with the accent when on, status text "Ambient light · On/Off" |
+| 02 | Thermostat Dial | Drag the dial (or the linked slider); arc, indicator dot and number move together | Raised round dial with fine tick marks, accent progress arc around it, large number in the centre, range e.g. 16–30° |
+| 03 | Media Player | Tap the raised play button to toggle; spectrum and progress run while playing, bars settle when paused | Raised circular play/pause button, row of accent spectrum bars above, inset progress track with time |
+| 04 | File Upload | Press: button sinks; file cards gather into one, progress fills, check appears, then the panel resets | Inset drop well, raised upload button inside, thin inset progress bar, percentage text |
+| 05 | Booking Picker | Choose a day: it sinks and fills with the accent; time slots open below; choose a slot: the booking summary appears | Row of raised day tiles, selected tile inset or accent-filled, raised slot pills, selected slot inset |
+| 06 | Quantity Stepper | Tap − / +: the button sinks and springs back; count and subtotal update together; buttons disable at the limits | Two raised round buttons around a large accent number, subtotal line underneath |
 
 ## Interaction contract
 
@@ -56,14 +56,14 @@ Use for a small number of hero controls on a calm, light screen: a smart-home pa
 
 Name the term in the prompt; "neumorphic" or "soft UI" is what steers the AI tool to the moulded look. Short prompts written for this library:
 
-| No. | English prompt line | 中文提示詞 |
-| --- | --- | --- |
-| 01 | Design a light neumorphic light switch: an inset pill track and a raised round knob shaped by soft highlights and shadows. On press the track sinks; on release the knob slides across, springs back and the light state flips. | 設計淺色新擬態燈光開關：內凹膠囊軌道配凸起圓形滑塊，用柔和高光和陰影塑造質感。按下時軌道下沉，鬆開後滑塊平移、回彈並切換燈光狀態。 |
-| 02 | Design a neumorphic thermostat dial with soft shadows and fine tick marks. While dragging, the indicator dot, the progress arc and the temperature number all move together. | 設計新擬態溫控旋鈕，加入柔和陰影和細小刻度。拖動時，指示點、進度圓弧和溫度數字同步變化。 |
-| 03 | Design a light neumorphic media player with a raised play button. Tapping toggles play and pause; while playing the spectrum bars and progress bar move, and when paused the bars settle down. | 設計淺色新擬態播放器，使用凸起的播放按鈕。點擊切換播放與暫停，播放時頻譜和進度條動態變化，暫停時頻譜收回。 |
-| 04 | Design a neumorphic upload panel with an inset drop well. After the button is pressed the file cards gather into one, the progress bar fills, a check mark appears, then the panel springs back to its start. | 設計帶內凹入口的新擬態上傳組件。按下按鈕後文件卡片依次收攏，進度條展開填充；完成後顯示勾選，再回彈復位。 |
-| 05 | Design a light neumorphic booking picker that uses soft shadows to show the selected state. Choosing a day opens the time slots below; choosing a slot shows the booking result, and the layout grows and shrinks smoothly. | 設計淺色新擬態預約組件，用柔和陰影區分選中狀態。選擇日期後展開時段，選中時段後顯示預約結果，佈局流暢伸縮。 |
-| 06 | Design a neumorphic quantity stepper with raised minus and plus buttons. Each tap sinks the button and springs it back, the quantity and price update together, and the button at a limit is disabled. | 設計新擬態數量調節組件，使用凸起的加減按鈕。點擊時按鈕下沉回彈，數量與金額同步變化，到達邊界時禁用對應按鈕。 |
+| No. | English prompt line |
+| --- | --- |
+| 01 | Design a light neumorphic light switch: an inset pill track and a raised round knob shaped by soft highlights and shadows. On press the track sinks; on release the knob slides across, springs back and the light state flips. |
+| 02 | Design a neumorphic thermostat dial with soft shadows and fine tick marks. While dragging, the indicator dot, the progress arc and the temperature number all move together. |
+| 03 | Design a light neumorphic media player with a raised play button. Tapping toggles play and pause; while playing the spectrum bars and progress bar move, and when paused the bars settle down. |
+| 04 | Design a neumorphic upload panel with an inset drop well. After the button is pressed the file cards gather into one, the progress bar fills, a check mark appears, then the panel springs back to its start. |
+| 05 | Design a light neumorphic booking picker that uses soft shadows to show the selected state. Choosing a day opens the time slots below; choosing a slot shows the booking result, and the layout grows and shrinks smoothly. |
+| 06 | Design a neumorphic quantity stepper with raised minus and plus buttons. Each tap sinks the button and springs it back, the quantity and price update together, and the button at a limit is disabled. |
 
 ## Acceptance criteria
 

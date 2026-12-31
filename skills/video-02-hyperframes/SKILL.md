@@ -3,7 +3,7 @@ name: video-02-hyperframes
 description: Use when you want an AI tool to make a video from web code (launch films, explainers, title cards, reels) and also find or generate the music, images and voiceover it needs. HyperFrames routes to HeyGen's official hyperframes, hyperframes-cli and media-use skills.
 ---
 # Video-02 — HyperFrames Pack
-**Category:** 工具庫 / Tool Library · 影片與媒體 / Video & Media
+**Category:** Tool Library · Video & Media
 **Powered by:** [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) `hyperframes` · `hyperframes-cli` · `media-use` (Apache-2.0)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skills' text; install the originals to use them.

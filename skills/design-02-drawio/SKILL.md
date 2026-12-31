@@ -3,7 +3,7 @@ name: design-02-drawio
 description: Use when a system, data model, process or user flow needs an editable diagram that stays in sync with code and lives in version control. draw.io routes to Agents365-ai/drawio-skill (editable .drawio files).
 ---
 # Design-02 — draw.io
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [Agents365-ai/drawio-skill](https://github.com/Agents365-ai/drawio-skill) (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

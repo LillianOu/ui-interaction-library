@@ -1,10 +1,10 @@
 ---
 name: ui-03-swipe-selection
-description: Use when letting users pick one option from a horizontal swipeable set. Swipe Selection (滑動選擇) UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
+description: Use when letting users pick one option from a horizontal swipeable set. Swipe Selection UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
 ---
-# UI-03 — 滑動選擇 / Swipe Selection
+# UI-03 — Swipe Selection
 
-**Category:** 輸入與控制 / Inputs & Controls
+**Category:** Inputs & Controls
 
 ## Effect
 

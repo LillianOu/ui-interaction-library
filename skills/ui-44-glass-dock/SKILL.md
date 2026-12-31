@@ -1,10 +1,10 @@
 ---
 name: ui-44-glass-dock
-description: Use when an app or site needs a compact icon-only launcher bar at the bottom of the screen, where the hovered icon grows, its neighbours grow a little with it, and its name appears above. Glass Dock (玻璃停靠欄) recipe with distance-based magnification, labels, touch and keyboard support and reduced-motion handling.
+description: Use when an app or site needs a compact icon-only launcher bar at the bottom of the screen, where the hovered icon grows, its neighbours grow a little with it, and its name appears above. Glass Dock recipe with distance-based magnification, labels, touch and keyboard support and reduced-motion handling.
 ---
-# UI-44 — 玻璃停靠欄 / Glass Dock
+# UI-44 — Glass Dock
 
-**Category:** 導覽與視圖 / Navigation & Views
+**Category:** Navigation & Views
 
 ## Effect
 
@@ -46,9 +46,9 @@ Timing follows UI-25 Easing & Timing; size changes use UI-26 Spring.
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Add a Glass Dock: a frosted glass bar centred at the bottom with icons only; on hover the icon under the pointer grows, its neighbours grow a little with it, and its name shows above. | 加一個玻璃停靠欄（Glass Dock）：底部居中只放圖標，懸停時當前圖標放大、相鄰圖標跟隨，上方顯示名稱。 |
+| English prompt line |
+| --- |
+| Add a Glass Dock: a frosted glass bar centred at the bottom with icons only; on hover the icon under the pointer grows, its neighbours grow a little with it, and its name shows above. |
 
 ## Copy-ready English prompt
 

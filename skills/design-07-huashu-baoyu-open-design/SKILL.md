@@ -3,7 +3,7 @@ name: design-07-huashu-baoyu-open-design
 description: Use when one prompt should produce a finished design deliverable as HTML: high-fidelity prototype, slide deck, animation, infographic or mockup, kept in your own files. Huashu + Baoyu routes to alchaincyf's huashu-design, JimLiu's baoyu-design and, for a full local design workspace, nexu-io's Open Design.
 ---
 # Design-07 — Huashu + Baoyu
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) (MIT) · [JimLiu/baoyu-design](https://github.com/JimLiu/baoyu-design) (MIT) · [nexu-io/open-design](https://github.com/nexu-io/open-design) (Apache-2.0, app + MCP server)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skills' text; install the originals to use them.
@@ -66,7 +66,7 @@ Requirements: Node to run the installer. `huashu-design` uses Python 3 and Playw
 
 ## Credit
 
-`huashu-design` by alchaincyf (花叔), MIT, checked at commit `798c423`. `baoyu-design` by Jim Liu (宝玉), MIT, checked at commit `6530033`. Checked on 2026-10-18. Open Design by nexu-io, Apache-2.0, checked on 2026-10-29 at commit `06de116` (v0.25.1).
+`huashu-design` by alchaincyf, MIT, checked at commit `798c423`. `baoyu-design` by Jim Liu, MIT, checked at commit `6530033`. Checked on 2026-10-18. Open Design by nexu-io, Apache-2.0, checked on 2026-10-29 at commit `06de116` (v0.25.1).
 
 ## Copy-ready English prompt
 

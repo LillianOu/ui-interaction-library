@@ -4,7 +4,7 @@ description: Use when any animation (UI transition, micro-interaction, loading s
 ---
 # Design-17 — motion-design-skill
 
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) `motion-design` (MIT: free to use, change and share, including commercially, as long as the licence notice is kept)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

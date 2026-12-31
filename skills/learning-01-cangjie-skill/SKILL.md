@@ -2,9 +2,9 @@
 name: learning-01-cangjie-skill
 description: Use when a book, course, talk, podcast or long video (with its text or transcript) should become a set of reusable Claude skills instead of a summary you never use again. Routes to kangarooking/cangjie-skill.
 ---
-# Learning-01 — cangjie-skill (仓颉)
+# Learning-01 — cangjie-skill
 
-**Category:** 學習庫 / Learning Library
+**Category:** Learning Library
 **Powered by:** [kangarooking/cangjie-skill](https://github.com/kangarooking/cangjie-skill) (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.
@@ -53,7 +53,7 @@ Requirements: an agent tool that can run sub-agents (Claude Code, Cursor, OpenCl
 
 ## Credit
 
-Original work by kangarooking (袋鼠帝), MIT. Checked on 2026-11-01 at commit `a28de55`.
+Original work by kangarooking, MIT. Checked on 2026-11-01 at commit `a28de55`.
 
 ## Copy-ready English prompt
 

@@ -1,10 +1,10 @@
 ---
 name: ui-29-parallax
-description: Use when a hero or illustrated section has layered art (sky, mountains, foreground) and should gain depth as the page scrolls, with background layers moving slower than the foreground. Parallax (視差滾動) recipe with layer speeds, performance, mobile and reduced-motion handling.
+description: Use when a hero or illustrated section has layered art (sky, mountains, foreground) and should gain depth as the page scrolls, with background layers moving slower than the foreground. Parallax recipe with layer speeds, performance, mobile and reduced-motion handling.
 ---
-# UI-29 — 視差滾動 / Parallax
+# UI-29 — Parallax
 
-**Category:** 滾動動效 / Scroll
+**Category:** Scroll
 
 ## Effect
 
@@ -45,9 +45,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Add Parallax to the hero: sky, far mountains and near trees move at different speeds as the page scrolls, background slowest. | 首屏加視差滾動（Parallax）：天空、遠山、近樹隨頁面滾動以不同速度移動，背景最慢。 |
+| English prompt line |
+| --- |
+| Add Parallax to the hero: sky, far mountains and near trees move at different speeds as the page scrolls, background slowest. |
 
 ## Copy-ready English prompt
 

@@ -3,7 +3,7 @@ name: dev-01-find-skills
 description: Use when you want to know whether a ready-made agent skill already exists for a job before building one yourself. Find Skills routes to Vercel's find-skills, which searches and installs from the open skills directory (skills.sh).
 ---
 # Dev-01 — Find Skills
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [vercel-labs/skills](https://github.com/vercel-labs/skills) `find-skills` (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

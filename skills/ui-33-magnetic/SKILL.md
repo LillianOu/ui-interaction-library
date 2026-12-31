@@ -1,10 +1,10 @@
 ---
 name: ui-33-magnetic
-description: Use when one primary call-to-action button should pull toward the cursor as it approaches and spring back when it leaves, on desktop. Magnetic (磁吸) button recipe with radius, pull strength, touch, keyboard and reduced-motion handling.
+description: Use when one primary call-to-action button should pull toward the cursor as it approaches and spring back when it leaves, on desktop. Magnetic button recipe with radius, pull strength, touch, keyboard and reduced-motion handling.
 ---
-# UI-33 — 磁吸 / Magnetic
+# UI-33 — Magnetic
 
-**Category:** 游標與懸停 / Cursor & Hover
+**Category:** Cursor & Hover
 
 ## Effect
 
@@ -44,9 +44,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Make the main call-to-action Magnetic: when the cursor comes within 100px the button drifts toward it, and springs back when the cursor leaves. Desktop only. | 主按鈕加磁吸效果（Magnetic）：游標靠近 100px 內時按鈕被吸過去，離開時彈回原位，只在桌面端。 |
+| English prompt line |
+| --- |
+| Make the main call-to-action Magnetic: when the cursor comes within 100px the button drifts toward it, and springs back when the cursor leaves. Desktop only. |
 
 ## Copy-ready English prompt
 

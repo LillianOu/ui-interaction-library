@@ -1,10 +1,10 @@
 ---
 name: ui-28-scroll-storytelling
-description: Use when a product or feature page should explain things one at a time as the reader scrolls, with the visual pinned in place while text steps pass by. Scroll Storytelling (滾動敘事) recipe with sticky layout, step detection, keyboard, mobile and reduced-motion handling.
+description: Use when a product or feature page should explain things one at a time as the reader scrolls, with the visual pinned in place while text steps pass by. Scroll Storytelling recipe with sticky layout, step detection, keyboard, mobile and reduced-motion handling.
 ---
-# UI-28 — 滾動敘事 / Scroll Storytelling
+# UI-28 — Scroll Storytelling
 
-**Category:** 滾動動效 / Scroll
+**Category:** Scroll
 
 ## Effect
 
@@ -46,9 +46,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Build a Scroll Storytelling section: the product image stays pinned on the right while three feature steps scroll on the left; the active step highlights and the image changes to match. | 做一段滾動敘事（Scroll Storytelling）：右邊產品圖固定不動，左邊三個賣點依次滾過，當前賣點高亮，圖片跟著切換。 |
+| English prompt line |
+| --- |
+| Build a Scroll Storytelling section: the product image stays pinned on the right while three feature steps scroll on the left; the active step highlights and the image changes to match. |
 
 ## Copy-ready English prompt
 

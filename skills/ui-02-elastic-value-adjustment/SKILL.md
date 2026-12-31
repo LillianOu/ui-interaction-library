@@ -1,10 +1,10 @@
 ---
 name: ui-02-elastic-value-adjustment
-description: Use when building a draggable or scrubbable numeric control such as quantity, size or volume. Elastic Value Adjustment (彈性數值調節) UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
+description: Use when building a draggable or scrubbable numeric control such as quantity, size or volume. Elastic Value Adjustment UI interaction recipe covering pointer, touch, keyboard, accessibility and reduced motion.
 ---
-# UI-02 — 彈性數值調節 / Elastic Value Adjustment
+# UI-02 — Elastic Value Adjustment
 
-**Category:** 輸入與控制 / Inputs & Controls
+**Category:** Inputs & Controls
 
 ## Effect
 

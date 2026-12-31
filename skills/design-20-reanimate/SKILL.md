@@ -4,7 +4,7 @@ description: Use when you want to rebuild an animation you saw (on a live site, 
 ---
 # Design-20 — reanimate
 
-**Category:** 工具庫 / Tool Library · 設計 / Design
+**Category:** Tool Library · Design
 **Powered by:** [NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate) (MIT: free to use, change and share, including commercially, as long as the licence notice is kept)
 **Website:** https://reanimate.niazmorshed.dev
 

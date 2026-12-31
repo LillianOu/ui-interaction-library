@@ -4,7 +4,7 @@ description: Use when an app, API or website you built needs a security check be
 ---
 # Dev-10 — security-audit-skill
 
-**Category:** 工具庫 / Tool Library · 開發與工作流 / Dev & Workflow
+**Category:** Tool Library · Dev & Workflow
 **Powered by:** [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) `security-audit` (MIT)
 
 > This skill is a guide, not a copy. It explains when to call an external skill, how to install it and how to get good results. It contains none of the original skill's text; install the original to use it.

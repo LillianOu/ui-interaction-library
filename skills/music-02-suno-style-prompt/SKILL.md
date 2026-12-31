@@ -3,9 +3,9 @@ name: music-02-suno-style-prompt
 description: "Use when a Suno Style (Music Style) prompt is needed; builds genre blend, BPM and groove, instruments, vocal, mood, exclusions and A/B variants."
 ---
 
-# Music-02 — 曲風提示詞 / Suno Style Prompt
+# Music-02 — Suno Style Prompt
 
-**Category:** 工具庫 / Tool Library · 音樂 / Music
+**Category:** Tool Library · Music
 
 Writes the text for Suno's Style field, plus Exclude Styles and A/B variants. Covers genre blending, rhythm, vocal, mood and scoring for video. Write the prompt in **English** (Suno reads it best), even for Mandarin songs, and name the language ("Mandarin vocals").
 

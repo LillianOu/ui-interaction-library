@@ -1,10 +1,10 @@
 ---
 name: ui-38-border-beam
-description: Use when one recommended plan, new feature or primary card should stand out with a short bright arc of light travelling around its border. Border Beam (邊緣流光) recipe with conic gradient, masking, pause control and reduced-motion handling.
+description: Use when one recommended plan, new feature or primary card should stand out with a short bright arc of light travelling around its border. Border Beam recipe with conic gradient, masking, pause control and reduced-motion handling.
 ---
-# UI-38 — 邊緣流光 / Border Beam
+# UI-38 — Border Beam
 
-**Category:** 氛圍與吸睛 / Ambient & Attention
+**Category:** Ambient & Attention
 
 ## Effect
 
@@ -45,9 +45,9 @@ Part of the sixteen-effect motion set (UI-25 to UI-40). Timing and easing follow
 
 ## Prompt terms
 
-| English prompt line | 中文提示詞 |
-| --- | --- |
-| Add a Border Beam to the recommended plan card: a short bright arc travelling around its 1.5px border every 3.5 seconds; no other card gets it. | 給推薦套餐卡片加邊緣流光（Border Beam）：一小段亮光沿 1.5px 邊框循環流動，3.5 秒一圈，其他卡片不加。 |
+| English prompt line |
+| --- |
+| Add a Border Beam to the recommended plan card: a short bright arc travelling around its 1.5px border every 3.5 seconds; no other card gets it. |
 
 ## Copy-ready English prompt
 
