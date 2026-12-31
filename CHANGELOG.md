@@ -8,6 +8,7 @@ All notable updates to this library are recorded here.
 
 - Design-22 Emil Kowalski's design skills: guide to emilkowalski/skills (MIT, commit 3ee2f06). Animation and interface decisions: build, choreograph, review and trim motion, gestures, mobile feel, stress-testing and layout shift.
 - Design-23 Impeccable: guide to pbakaus/impeccable (Apache-2.0, commit 98b3a9d). Builds and restyles interfaces without the generic AI look, then critiques, audits and polishes them; includes a rule-based checker.
+- Video-10 OpenMontage: guide to calesthio/OpenMontage (AGPL-3.0, commit cdf36a0). Agent-run video production from research and script to final render, with free and paid tool options, approval steps and budget settings.
 
 ### Changed
 

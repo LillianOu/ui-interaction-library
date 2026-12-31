@@ -10,7 +10,7 @@ Skill Library
 ├── 2. Tool Library      tools you use to make things
 │   ├── Design                                                      Design-01 … Design-23
 │   ├── Dev & Workflow                                              Dev-01 … Dev-15
-│   ├── Video & Media                                               Video-01 … Video-09
+│   ├── Video & Media                                               Video-01 … Video-10
 │   ├── Content & Social                                            Content-01 … Content-02
 │   └── Music                                                       Music-01 … Music-02
 ├── 3. Learning Library  learning from books, courses and talks     Learning-01
@@ -215,6 +215,7 @@ In workflow order.
 | Video-07 | [Remotion Skills (official)](skills/video-07-remotion-skills/SKILL.md) | Build, preview and render any custom Remotion video; fix Remotion code. Remotion License applies |
 | Video-08 | [VoiceStudio](skills/video-08-voicestudio/SKILL.md) | Voiceovers, dubbing, transcripts and audiobooks on your own computer |
 | Video-09 | [AI Video Prompt Director](skills/video-09-ai-video-prompt-director/SKILL.md) | One sentence or reference image → timed storyboard and a copy-ready prompt for Muse Video, Veo, Kling and similar |
+| Video-10 | [OpenMontage](skills/video-10-openmontage/SKILL.md) | Whole video productions run by an AI agent: research, script, voice, footage, captions and render; also clips, dubbing and stock-footage montages |
 
 ### Content & Social
 
@@ -255,7 +256,7 @@ Links to check, not skills.
 | UI | UI-45 |
 | Design | Design-24 |
 | Dev & Workflow | Dev-16 |
-| Video & Media | Video-10 |
+| Video & Media | Video-11 |
 | Content & Social | Content-03 |
 | Music | Music-03 |
 | Learning | Learning-02 |
