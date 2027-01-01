@@ -4,7 +4,7 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---------- saved skills (kept in this browser only) ---------- */
 const KEY = 'aarvo-skills-saved';
-let saved = [];
+let saved = [], onSaved = () => {};   // the home page's list redraws itself through onSaved
 const load = () => { try { const v = JSON.parse(localStorage.getItem(KEY) || '[]'); saved = Array.isArray(v) ? v : []; } catch { saved = []; } };
 const paintSaved = () => {
   $$('[data-count]').forEach((e) => { e.textContent = saved.length || ''; });
@@ -14,6 +14,7 @@ const paintSaved = () => {
     b.classList.toggle('on', on);
     b.setAttribute('aria-pressed', on);
   });
+  onSaved();
 };
 load(); paintSaved();
 document.addEventListener('click', (e) => {
@@ -23,7 +24,9 @@ document.addEventListener('click', (e) => {
   load();
   saved = saved.includes(id) ? saved.filter((x) => x !== id) : [...saved, id];
   try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch {}
+  const gone = b.closest('.card');
   paintSaved();
+  if (gone?.hidden) ($('.card:not([hidden]) [data-save]') || $('.none .btn')).focus({ preventScroll: true });
 });
 addEventListener('storage', () => { load(); paintSaved(); });
 addEventListener('pageshow', () => { load(); paintSaved(); });
@@ -87,7 +90,7 @@ if (list) {
   $('.none .btn').addEventListener('click', () => set(() => { q = ''; cat = 'All'; only = false; n = STEP; }));
   $('#all-demos').addEventListener('click', (e) => { e.preventDefault(); set(() => { q = ''; cat = 'UI'; only = false; n = STEP; }); toList(); });
   $('[data-saved]').addEventListener('click', (e) => { e.preventDefault(); set(() => { q = ''; cat = 'All'; only = true; n = STEP; }); toList(); });
-  addEventListener('pageshow', () => only && draw());
+  onSaved = () => { if (only) draw(); };
   draw();
   if (only) list.scrollIntoView();
 }
