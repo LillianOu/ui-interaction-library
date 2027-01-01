@@ -2,6 +2,12 @@
 
 All notable updates to this library are recorded here.
 
+## [0.35.0] - 2027-01-01
+
+### Added
+
+- The Skill Library website: one page per skill, with search, category filters, saved skills, copy-ready prompts and the live demos. `site/build.py` makes it from the README, `skills/` and `demo/`, and `.github/workflows/site.yml` publishes it on GitHub Pages after every change to `main`.
+
 ## [0.34.0] - 2026-12-31
 
 ### Added

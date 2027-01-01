@@ -267,6 +267,12 @@ A new skill joins the category it fits and takes that category's next number; se
 
 Tool Library and Learning Library guides link to each tool's own GitHub page and name its licence, so you know where to install it from. They are written in our own words and copy none of the original's text.
 
+## Website
+
+The library is also a website: **https://lillianou.github.io/ui-interaction-library/**. Every skill has its own page with a short explainer, its copy-ready prompt and, for UI skills, the live demo. You can search, filter by category and save skills.
+
+The site is built from this README, `skills/` and `demo/` by `site/build.py`, and GitHub rebuilds it after every change to `main`. Nothing on it is edited by hand. To see it on your own computer, run `python3 site/build.py` and open `_site/index.html`.
+
 ## Live demo
 
 Every UI Library skill has a working demo in `demo/`. `demo/index.html` is the gallery; each skill has its own page named like its folder (for example `demo/ui-07-drag-to-expand-and-collapse.html`), UI-15 to UI-22 are shown together on `demo/returns-bench.html`, and the sixteen motion skills UI-25 to UI-40 are also shown side by side on `demo/motion-essentials.html`. Deploy the repo on Vercel to browse them at a live link: `vercel.json` sends the site root to the gallery. Tool Library and Learning Library entries are guides, so they have no interaction demo; `demo/design-toolkit.html` is a visual field guide to the design tools they cover.
@@ -293,6 +299,7 @@ CONTRIBUTING.md                      how to add a skill and pick its category
 CHANGELOG.md                         what changed and when
 AGENTS.md / CLAUDE.md                rules for AI agents working in this repo
 demo/                                live demos: index.html gallery, one page per skill
+site/                                the website: build script, look and short UI explainers
 vercel.json                          Vercel config (root redirects to /demo/)
 LICENSE                              MIT
 ```

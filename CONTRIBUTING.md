@@ -9,7 +9,8 @@
 7. UI Library skills only — build a demo: copy `demo/_template.html` to `demo/<category>-<NN>-<name>.html` (same name as the skill folder), build the interaction in it using the tokens in `demo/assets/demo.css`, fix the prev/next links of its neighbours, and add a card for it in `demo/index.html`. Check it at 375px and with reduced motion.
 8. Add a row to the matching category table in `README.md`, update "Next numbers", and add a line to `CHANGELOG.md`, all in the same change.
 
-9. Do not add "inspired by" credits to people unless Lilian confirms the original creator.
+9. UI Library skills only — add a one-line explainer for the website in `site/explainers.json`: one plain sentence on what people see. Without it the website uses the first sentence of **Effect**. Everything else on the website comes from the README row and the `SKILL.md`, so a new skill appears there by itself.
+10. Do not add "inspired by" credits to people unless Lilian confirms the original creator.
 
 Keep commits small and descriptive. Do not add private client, employer, health, account or analytics data.
 
