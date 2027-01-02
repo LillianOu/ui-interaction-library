@@ -2,6 +2,12 @@
 
 All notable updates to this library are recorded here.
 
+## [0.37.0] - 2027-01-02
+
+### Added
+
+- Dev-16 REA: guide to morluto/rea (MIT, commit ec47190). Explains how a feature in a finished app, game or website works, with evidence, then helps build your own version. Covers permission, fake downloads and what was tested.
+
 ## [0.36.0] - 2027-01-02
 
 ### Added
