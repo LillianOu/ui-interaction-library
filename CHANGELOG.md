@@ -2,6 +2,17 @@
 
 All notable updates to this library are recorded here.
 
+## [0.36.0] - 2027-01-02
+
+### Added
+
+- Design-24 Three.js: guide to mrdoob/three.js (MIT, commit 268da9e). Real 3D in a web page, with the official docs for AI agents, and phone, accessibility and fallback rules.
+- `web-design-references.md`: Jiro Build, header.design, Human Made and Recent, with cost and usage terms. Link only.
+
+### Changed
+
+- Video-02 HyperFrames Pack rechecked at commit c93d50b: now six core skills, needs Node.js 22.19+, and explains how to turn off usage data.
+
 ## [0.34.0] - 2026-12-31
 
 ### Added
