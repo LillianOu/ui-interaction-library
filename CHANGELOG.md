@@ -2,6 +2,12 @@
 
 All notable updates to this library are recorded here.
 
+## [0.38.0] - 2027-01-02
+
+### Added
+
+- Dev-17 Muse Hub: guide to Atlas-Agents-Hub/muse-hub (MIT, commit 42df6aa0). Fifteen specialist kits for Meta's Muse AI and a searchable skill catalogue. Covers how to pick one skill, which sources to skip and what was tested.
+
 ## [0.37.0] - 2027-01-02
 
 ### Added
