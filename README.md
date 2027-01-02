@@ -9,7 +9,7 @@ Skill Library
 ├── 1. UI Library        effects you put into pages and apps       UI-01 … UI-44
 ├── 2. Tool Library      tools you use to make things
 │   ├── Design                                                      Design-01 … Design-24
-│   ├── Dev & Workflow                                              Dev-01 … Dev-16
+│   ├── Dev & Workflow                                              Dev-01 … Dev-17
 │   ├── Video & Media                                               Video-01 … Video-10
 │   ├── Content & Social                                            Content-01 … Content-02
 │   └── Music                                                       Music-01 … Music-02
@@ -203,6 +203,7 @@ In workflow order.
 | Dev-14 | [Obscura](skills/dev-14-obscura/SKILL.md) | Light browser for agents that reads many pages as clean Markdown |
 | Dev-15 | [graphify](skills/dev-15-graphify/SKILL.md) | Turn a large project folder (code, docs, PDFs, images, video) into a knowledge graph agents can query instead of reading every file |
 | Dev-16 | [REA](skills/dev-16-rea/SKILL.md) | See how a feature in an app, game or website really works, with evidence, then build your own version |
+| Dev-17 | [Muse Hub](skills/dev-17-muse-hub/SKILL.md) | Set up a specialist assistant in Meta's Muse AI, or pick one skill from a catalogue of 5,200+ |
 
 ### Video & Media
 
@@ -258,7 +259,7 @@ Links to check, not skills.
 | --- | --- |
 | UI | UI-45 |
 | Design | Design-25 |
-| Dev & Workflow | Dev-17 |
+| Dev & Workflow | Dev-18 |
 | Video & Media | Video-11 |
 | Content & Social | Content-03 |
 | Music | Music-03 |
