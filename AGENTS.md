@@ -31,6 +31,10 @@ Lilian keeps a profile of how she works and what she wants in her private repo `
 
 For any game UI design task, read [`game-ui-references.md`](game-ui-references.md) first. Use the sites it lists for reference and pick the source that fits the job (layout, style, motion, or assets). Only copy assets marked ✅ into this repo, and put them in `game-assets/` with their licence file. Never download or commit screenshots or artwork from sites marked ❌.
 
+## Web design references
+
+For landing pages and hero sections, [`web-design-references.md`](web-design-references.md) lists sites to browse, with their cost and usage terms. Link only: never copy their templates, code, prompts or images into this repo.
+
 ## Never commit
 
 Private client, employer, health, account or analytics data, API keys, tokens or passwords. This repo is public.

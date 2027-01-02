@@ -8,7 +8,7 @@ Every skill AARVO uses, in one place, sorted by category. Each entry is a self-c
 Skill Library
 ├── 1. UI Library        effects you put into pages and apps       UI-01 … UI-44
 ├── 2. Tool Library      tools you use to make things
-│   ├── Design                                                      Design-01 … Design-23
+│   ├── Design                                                      Design-01 … Design-24
 │   ├── Dev & Workflow                                              Dev-01 … Dev-15
 │   ├── Video & Media                                               Video-01 … Video-10
 │   ├── Content & Social                                            Content-01 … Content-02
@@ -181,6 +181,7 @@ In workflow order.
 | Design-21 | [Character Sheet Builder](skills/design-21-character-sheet-builder/SKILL.md) | Consistent character reference sheets from an image or description: hero, turnaround, 12 expressions, 12 poses, details and palette |
 | Design-22 | [Emil Kowalski's design skills](skills/design-22-emil-kowalski-skills/SKILL.md) | Better animation and interface decisions: when to animate, timing, gestures, choreography, motion review and stress-testing |
 | Design-23 | [Impeccable](skills/design-23-impeccable/SKILL.md) | Design without the generic AI look, then critique, audit and polish it with named commands |
+| Design-24 | [Three.js](skills/design-24-three-js/SKILL.md) | Real 3D in a web page: products you can turn, 3D heroes, particles and shaders |
 
 ### Dev & Workflow
 
@@ -207,7 +208,7 @@ In workflow order.
 | No. | Skill | Job |
 | --- | --- | --- |
 | Video-01 | [HyperFrames Video](skills/video-01-hyperframes-video/SKILL.md) | Lilian's tested workflow: reels, animated cards and title sequences from HTML to MP4 |
-| Video-02 | [HyperFrames Pack (official)](skills/video-02-hyperframes/SKILL.md) | The official HyperFrames skills, plus music, images and voiceover. Same tool as Video-01; use one per session |
+| Video-02 | [HyperFrames Pack (official)](skills/video-02-hyperframes/SKILL.md) | The official HyperFrames skills: build, render, ready-made blocks, music, images and voiceover. Same tool as Video-01; use one per session |
 | Video-03 | [OpenFilm](skills/video-03-openfilm/SKILL.md) | Agent-made films you finish by hand in a real editor; NLE export |
 | Video-04 | [Remotion Shotcraft](skills/video-04-remotion-shotcraft/SKILL.md) | Cinematic product promo videos of a website or app |
 | Video-05 | [Sena & Pudding Reel Builder](skills/video-05-sena-pudding-reel-builder/SKILL.md) | Builds the Sena & Pudding English reels by script |
@@ -248,13 +249,14 @@ Turning books, courses, talks and podcasts into knowledge you can use.
 Links to check, not skills.
 
 - **Game UI:** curated reference sites and licence-cleared asset sources in [`game-ui-references.md`](game-ui-references.md). Downloaded assets go in [`game-assets/`](game-assets/README.md).
+- **Web design:** galleries and template sites for hero sections and landing pages, with cost and usage terms, in [`web-design-references.md`](web-design-references.md). Link only.
 
 ## Next numbers
 
 | Category | Next |
 | --- | --- |
 | UI | UI-45 |
-| Design | Design-24 |
+| Design | Design-25 |
 | Dev & Workflow | Dev-16 |
 | Video & Media | Video-11 |
 | Content & Social | Content-03 |
